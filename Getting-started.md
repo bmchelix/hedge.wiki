@@ -41,7 +41,7 @@ The browser displays the hEdge IoT Platform home page.
 The hEdge IoT Platform user interface provides a seamless and efficient interaction for users aiming to manage and optimize their IoT devices and data at the edge of their network.
 
 The user interface offers the following features and functionalities:
-Manage d* evices
+* Manage devices
 * Leverage machine learning
 * Create rules and workflows
 * Monitor and configure service health
