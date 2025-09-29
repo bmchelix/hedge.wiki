@@ -10,7 +10,7 @@ With hEdge IoT Platform, users can harness operational data, ensuring predictive
 * Fortifies every step of the data journey with industry-leading measures, protecting against unauthorized access and maintaining data integrity.
 * Provides enterprise-wide visibility, offering a unified view of operational data. This holistic perspective fosters collaboration and enhances operational efficiency by aligning departments toward shared goals.
 
-### Usage scenarios
+## Usage scenarios
 The following usage scenarios illustrate the applications of hEdge IoT Platform:
 * Anomaly detection
   -Monitor remote devices and equipment.
