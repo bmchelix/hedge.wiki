@@ -61,18 +61,19 @@ The hEdge IoT Platform user interface provides a seamless and efficient interact
 
 The user interface offers the following features and functionalities:
 
-Manage devices
-Leverage machine learning
-Create rules and workflows
-Monitor and configure service health
-Administer user roles
+Mana* ge devices
+* Leverage machine learning
+* Create rules and workflows
+* Monitor and configure service health
+* Administer user roles
 hEdge IoT Platform displays the default page. The system displays the following page when you choose an instance from the following list. 
+
 <img width="379" height="125" alt="image" src="https://github.com/user-attachments/assets/aad477bf-5e36-4187-896b-dc4086a105ac" />
 
-1. Dashboards: The dashboard is a central hub for data insights and license management. You can build a dashboard, combine data from different sources into reports, and view the usage of license entitlements from various sources. 
-2. Device management: The Device Management menu provides tools for managing and monitoring devices within the hEdge IoT Platform environment. With this menu, you gain visibility into your devices' health and status, perform administrative tasks, and ensure the smooth operation of your IT infrastructure. The Device Management menu contains the following sub-menus:
+1. **Dashboards**: The dashboard is a central hub for data insights and license management. You can build a dashboard, combine data from different sources into reports, and view the usage of license entitlements from various sources. 
+2. **Device management**: The Device Management menu provides tools for managing and monitoring devices within the hEdge IoT Platform environment. With this menu, you gain visibility into your devices' health and status, perform administrative tasks, and ensure the smooth operation of your IT infrastructure. The Device Management menu contains the following sub-menus:
 * Profiles: This submenu manages device profiles. You can use these profiles to group devices based on shared characteristics, such as device type, location, and vendor. 
-* Devices: The Devices submenu is the main section for viewing and managing devices. This option lets you view the list of devices, their properties, status, and other relevant information. You can also perform actions on individual devices or groups of devices, such as discovering new devices, updating device configurations, and collecting data.
+* **Devices**: The Devices submenu is the main section for viewing and managing devices. This option lets you view the list of devices, their properties, status, and other relevant information. You can also perform actions on individual devices or groups of devices, such as discovering new devices, updating device configurations, and collecting data.
 * Nodes: This submenu refers to the nodes deployed on the managed devices. You can view their status, monitor their connectivity, and manage their configurations.
 3. Intelligence: The Intelligence menu is a central hub for leveraging data and advanced analytics within hEdge IoT Platform. It lets you gain deeper insights into your systems, automate tasks, and proactively address potential issues. The menu contains the following sub-menus:
 * Rule Editor: This option lets you create and manage rules to trigger actions or alerts based on specific conditions or events. You can use these rules to automate tasks such as sending notifications or executing scripts.
