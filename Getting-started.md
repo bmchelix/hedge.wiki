@@ -2,6 +2,7 @@ This topic provides a high-level information about getting started with hEdge IO
 hEdge IoT Platform## 
 hEdge IoT Platform offers the management of Internet of Things (IoT) Edge infrastructure through its advanced analytics and remediation framework. It serves as a strategic tool for IT and OT professionals, aiding decision-makers in effectively navigating the complexities of modern IoT and edge environments. It collects, processes, and analyzes data at the edge, providing automation and remediation directly at the edge. Machine Learning models detect anomalies, offer predictive maintenance, and enhance operational excellence.
 <img width="643" height="266" alt="image" src="https://github.com/user-attachments/assets/3d8dd440-baf5-43ec-8209-6a03387919d2" />
+
 **Tip**: To view all videos for the product, navigate to [Videos](https://docs.bmc.com/xwiki/wiki/internal/view/IT-Operations-Management/Operations-Management/HelixedgeGithubdev/PDFs-and-videos/).
 Click Subscribe to receive notifications about new BMC Docs videos on YouTube.
 Key features### 
