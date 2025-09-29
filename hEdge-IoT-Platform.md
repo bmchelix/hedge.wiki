@@ -1,0 +1,1 @@
+hEdge IoT Platform collects and funnels operational data into data management systems, combining IT and OT data so you can effectively monitor all business-critical systems to predict failures before they happen. 
