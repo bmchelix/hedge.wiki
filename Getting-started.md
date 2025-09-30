@@ -133,42 +133,8 @@ The following scenarios use the example of creating a service request for an oil
 This information explains the service request by providing context on the oil-level issue. 
 * Raising a new event because of workflow: In a proactive maintenance workflow, hEdge IoT Platform might trigger a series of actions when a low oil level event is detected. As part of this workflow, hEdge IoT Platform generates a new event to indicate the initiation of the service request process. This event-driven approach ensures timely response and resolution to the identified issue.
 * The Event structure provides a standardized format for representing events in hEdge IoT Platform. The following table provides a breakdown of key fields:
-<html>
-<body>
-<!--StartFragment-->
-Parameter | Description | Example
--- | -- | --
-id | A unique identifier for the event. | 123456
-class | Nature of the event (EVENT, ANOMALY, ALARM, COMMAND). | EVENT
-event_type | Type of event. (CreateTicket, UpdateTicket). | CreateTicket
-device_name | Device associated with the event. | Sensor1
-name | Description of the event. | Temperature Alert
-msg | Additional details or messages related to the event. | Temperature exceeding threshold
-severity | Severity level (CRITICAL, MAJOR, MINOR). | CRITICAL
-priority | Priority assigned to the event. | High
-profile | Device profile linked to the event. | TemperatureSensorProfile
-source_node | Original node that generated the event. | NodeA
-status | Status of the event (open, closed, and so on). | open
-related_metric | Metric associated with the event. | Temperature
-threshold | The threshold value that triggered the event. | 30.0
-actual_value | Actual numeric value of the metric. | 32.5
-actual_value_str | Actual value in string format. | 32.5
-unit | Unit of measurement for the metric. | Celsius
-location | Geographical location of the device. | RoomA
-version | Version information. | 1
-additional_data | Additional contextual data in key-value pairs. | Category
-event_source | Source of the event. | Sensor
-correlation_id | Unique identifier for correlating events and actions. | C123456
-tags | Tags associated with the event. | Temperature, Alert
-remediations | The array of remediation actions. | Type
-created | Time stamp indicating event creation. | 1636072800
-modified | Time stamp indicating last modification. | 1636072800
-is_new_event | Flag indicating whether the event is new or an update. | true
-is_remediation_txn | Flag indicating if that event is a remediation transaction. | false
+<img width="1483" height="994" alt="image" src="https://github.com/user-attachments/assets/d2518cbe-78e5-43b6-b605-ea85fb3a67f5" />
 
-<!--EndFragment-->
-</body>
-</html>
 
 ###Example
 Consider the structure of an event triggered by a sudden temperature rise in an industrial device:
