@@ -197,7 +197,33 @@ json
   }
 }
 
+## User goals and features
+In hEdge IoT Platform, users have specific goals they aim to achieve while utilizing the environment's features. Here are some common user goals and the corresponding features that hEdge IoT Platform offers to help accomplish them:
 
-
-
-
+* Role: OT Analyst
+User goals: 
+  -Monitor and analyze IoT device data
+  -Create and run rules for device behavior
+  -Implement and manage machine learning models
+  -Troubleshoot and resolve device-related issues
+Features:
+  -Real-time data visualization on the dashboard
+  -Rule Engine for defining device behavior
+  -Machine learning integration for predictive analysis
+* Role: Tenant Administrator
+User goals: 
+  -Manage users and roles within the tenant
+  -Configure and customize device profiles
+Features:
+  -User and role management
+  -Device profile configuration
+* Role: Dashboard User
+User goals: 
+  -View and interpret data on BMC Helix Dashboards.
+Features:
+  -Intuitive and customizable dashboards
+* Role: Platform Administrator
+User goals: 
+  -Manage the overall hEdge IoT Platform environment.
+Features:
+  -Platform-wide administration tools
