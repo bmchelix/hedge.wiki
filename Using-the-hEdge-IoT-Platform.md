@@ -39,9 +39,9 @@ The following sections provide more details on these tasks.
    * Units of measurement: Use this field to specify the unit in which the hEdge IoT Platform reports the metric data. It ensures that the data hEdge IoT Platform collects is presented in a standardized format, making it easier for users and systems to interpret. For example, enter units of measurement as degrees Celsius (°C), meters (m), liters (L), or percentage (%).
    * Field type: Select the appropriate field type from the list corresponding to the metric. The list type indicates the type of metric to be collected.
    * Read/Write: Select if the metric is read-only or write-only, or both. The following are the available options:
-     -Read: Users can observe or report the metric data if they select this option. The Read/Write option indicates whether hEdge IoT Platform can read the metric value from the IoT device, the hardware, written back, or both.
-     -Write: Users can modify or update the metric data through the device profile if they select this option. Users can change the data associated with this field.
-     -Read/Write: Users can modify or update the metric data and also observe the metric data through the device profile if they select this option.  
+     * Read: Users can observe or report the metric data if they select this option. The Read/Write option indicates whether hEdge IoT Platform can read the metric value from the IoT device, the hardware, written back, or both.
+     * Write: Users can modify or update the metric data through the device profile if they select this option. Users can change the data associated with this field.
+     * Read/Write: Users can modify or update the metric data and also observe the metric data through the device profile if they select this option.  
 4. Click Add.
 hEdge IoT Platform displays the new device profile on the Device profile page. hEdge IoT Platform creates a basic profile and automatically takes you to this profile to add more attributes. After you create the new device profile, adjust the attributes to represent the specific device type or category. This process ensures that the profile aligns with the unique characteristics and functionalities of the associated devices. To achieve this alignment, edit and configure the device attributes, metrics, commands, and contextual attribute elements in the newly created device profile.
 5. (_Optional_) To edit the device profile, perform the following steps:
