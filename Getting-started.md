@@ -136,7 +136,7 @@ This information explains the service request by providing context on the oil-le
 <img width="1483" height="994" alt="image" src="https://github.com/user-attachments/assets/d2518cbe-78e5-43b6-b605-ea85fb3a67f5" />
 
 
-###Example
+### Example
 Consider the structure of an event triggered by a sudden temperature rise in an industrial device:
 
 {
@@ -170,10 +170,10 @@ Consider the structure of an event triggered by a sudden temperature rise in an 
   "is_remediation_txn": false
 }
 
-##Commands
+## Commands
 Commands in hEdge IoT Platform are instructions or directives sent to devices in the IoT network. These commands can trigger specific actions, configurations, or device responses. They play a crucial role in orchestrating device behavior and implementing changes.
 
-###Example
+### Example
 In this example, the AdjustParameters command instructs IndustrialMachine1 to adjust its temperature threshold to 90.0 degrees Celsius and switch to normal operating mode.
 
 json
