@@ -45,9 +45,9 @@ The following sections provide more details on these tasks.
 4. Click Add.
 hEdge IoT Platform displays the new device profile on the Device profile page. hEdge IoT Platform creates a basic profile and automatically takes you to this profile to add more attributes. After you create the new device profile, adjust the attributes to represent the specific device type or category. This process ensures that the profile aligns with the unique characteristics and functionalities of the associated devices. To achieve this alignment, edit and configure the device attributes, metrics, commands, and contextual attribute elements in the newly created device profile.
 5. (_Optional_) To edit the device profile, perform the following steps:
-   a. Click a device profile.
-   b. In the Edit device profile panel, modify the fields.
-   c. Click **Save**.
+   1. Click a device profile.
+   2. In the Edit device profile panel, modify the fields.
+   3. Click **Save**.
 
 
 ### To create a device profile:
