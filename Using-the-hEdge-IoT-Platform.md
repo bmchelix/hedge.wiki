@@ -38,8 +38,8 @@ The following sections provide more details on these tasks.
    * Metric name: Use this field to define specific data or measurements the associated devices provide. The metric name must describe the type of information hEdge IoT Platform collects. For example, if the device measures humidity, type the metric name as humidityLevel. Use underscore (_), not space, as a separator between words. For example, enter Device_ID. Use underscore (_), not space, as a separator between the Device and the ID. 
    * Units of measurement: Use this field to specify the unit in which the hEdge IoT Platform reports the metric data. It ensures that the data hEdge IoT Platform collects is presented in a standardized format, making it easier for users and systems to interpret. For example, enter units of measurement as degrees Celsius (°C), meters (m), liters (L), or percentage (%).
    * Field type: Select the appropriate field type from the list corresponding to the metric. The list type indicates the type of metric to be collected.
-The following table describes the field types, their descriptions, and examples for reference:
-<img width="1232" height="851" alt="image" src="https://github.com/user-attachments/assets/04f7ef40-8949-426c-a63b-3eb6d4e7512e" /> 
+The descriptions of the field types and their examples are given below:
+     -
    * Read/Write: Select if the metric is read-only or write-only, or both. The following are the available options:
      -Read: Users can observe or report the metric data if they select this option. The Read/Write option indicates whether hEdge IoT Platform can read the metric value from the IoT device, the hardware, written back, or both.
      -Write: Users can modify or update the metric data through the device profile if they select this option. Users can change the data associated with this field.
