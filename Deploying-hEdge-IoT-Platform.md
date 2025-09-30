@@ -1,0 +1,1 @@
+To deploy the hEdge IoT Platform, see [Deploy hEdge in a docker environment.](https://github.com/bmchelix/hedge/blob/main/hedge-deployment/docker/README.md)
