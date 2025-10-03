@@ -17,8 +17,8 @@ You can set up and adjust device profiles by making operations smoother, using r
 
 Complete the following tasks to create a device profile.
 1. Create a device profile.
-2. Configure the device attributes.
-3. Configure downsampling interval.
+2. Configure the device attributes. Device attributes have the intrinsic properties and characteristics of devices associated with the profile. Configuring the device attributes involves defining parameters, for instance, device ID, location, firmware version, and other details that provide an overview of the identity and context of the device.
+3. Configure downsampling interval. You apply downsampling on edge nodes to reduce the data transmitted to the system. With this option, you configure devices to collect data more or less frequently than the profile's default. Some devices override this configuration based on protocols (for example, REST API) instead of relying on the system's collection intervals. By adjusting these settings, you balance capturing detailed data (higher sampling frequency, shorter collection interval) and reducing resource consumption (lower sampling frequency, longer collection interval). When configuring this option, the system applies to all metrics in the profile unless it overrides.  
 4. Add the device metric.
 5. Add commands.
 6. View contextual attributes.
@@ -61,3 +61,15 @@ hEdge IoT Platform displays the new device profile on the Device profile page. h
 6. (_Optional_) To edit the device attributes, perform the following steps:
   1. Click a device attribute.
   2. In the Edit device attribute panel, modify the fields and save your changes.
+
+### To configure aggregation and downsampling interval:
+1. On the Device profile page, click a profile.
+2. On the Edit device profile page, select **Metrics**.
+3. On the **Metrics **tab, perform the following steps:
+   1. In the **Sampling interval** field, enter the frequency to capture data points in seconds. The default value is 240 seconds.
+   2. In the **Collection interval** field, enter the interval in seconds to retrieve the latest data point from the node. The default value is 20 seconds.
+   3. In the **Aggregates **option, select one or all of the following options:
+      * Average: Selecting this option provides a general understanding of the typical value during that period. If checked, the system calculates the average value of all the data points collected from the node during the collection interval, like the average signal strength percentage in the specified collection interval of 20 seconds. The system records the values as <_metric name_>_avg. For example, if the metric is in temperature, then the system records the mean temperature as temperature_avg.
+      * Min: Selecting this option helps identify potential dips or drops in the metric. If checked, the system stores the minimum value observed for the metric within the collection interval, such as the lowest signal strength percentage in 20 seconds. The system records the values as <_metric name_>_min. For example, if the metric is in temperature, then the system records the minimum temperature as temperature_min.
+      * Max: Selecting this option helps identify potential spikes or peaks in the metric. If checked, the system stores the minimum value observed for the metric within the collection interval, such as the lowest signal strength percentage recorded in 20 seconds. The system records the values as <_metric name_>_max. For example, if the metric is in temperature, then the system records the minimum temperature as temperature_max. 
+The system enables all options by default. If you turn off these checkboxes, the system stores only the latest value collected at the defined collection interval. 
