@@ -50,5 +50,14 @@ hEdge IoT Platform displays the new device profile on the Device profile page. h
    3. Click **Save**.
 
 
-### To create a device profile:
-1. 
+### To configure device attributes:
+1. On the device profile page, click the newly created device profile.
+2. On the Edit device profile page, select **Device attributes > New**. 
+3. In the New device attribute panel, enter the following information:
+   * **Attribute Name**: This field refers to the name assigned to a specific attribute or property associated with a device profile. Identify and categorize various characteristics or data points related to the device. Use underscores (_) or no space as separators between words. For example, if the device measures humidity, type the metric name as DeviceID.
+   * (_Optional_) **Default value**: This field is optional to specify a predetermined or initial value for a particular attribute in a device profile. hEdge IoT Platform uses this value as a starting point or fallback when the system does not override the default value in the devices associated with this profile. For example, if the sensor occasionally loses connection or fails to provide real-time data, set a default value for the Temperature attribute. For instance, set the default value to 'N/A' (Not Available) or a specific temperature, such as 25°C. If the sensor fails to transmit data, hEdge IoT Platform uses this default value to maintain continuity in data reporting.
+4. Click Add.
+5. Repeat steps 3 and 4 to add more device attributes.
+6. (_Optional_) To edit the device attributes, perform the following steps:
+  1. Click a device attribute.
+  2. In the Edit device attribute panel, modify the fields and save your changes.
