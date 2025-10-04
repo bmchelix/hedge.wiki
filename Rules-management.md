@@ -87,6 +87,39 @@ The structure depends on the specific requirements of the REST API and the data 
        1. Test the rule by generating sample data or events that match the defined conditions.
        2. Monitor the rule's performance and make sure that it responds as expected.
 
+## Activating or deactivating rules
+You can activate or deactivate rule options in Rule Designer to control the operational state of specific rules. These options provide flexibility in managing automated responses and adjustments based on changing requirements or system conditions.
+
+You can deactivate rules when you want to:
+* Temporarily suspend operations or make updates to configurations
+* Prevent rules from actively processing data and triggering actions temporarily
+* Carry out maintenance or troubleshoot an issue
+You can activate the rule when you want to:
+* Monitor, evaluate, and respond to incoming data streams or events
+* Automate actions based on defined conditions
+* Enable automation and real-time decision-making based on the defined logic in the rule
+
+### Before you begin
+* Make sure you understand the rules you intend to activate or deactivate. Know the specific rule names and their functions.
+* Familiarize yourself with the activation status of each rule. Identify whether a rule is currently active or inactive.
+* Understand the configurations and conditions set in each rule. This information is essential for making informed decisions when activating or deactivating rules.
+**Important**: Be aware of the system's current state and the impact that activating or deactivating rules might have on ongoing processes.
+
+### To activate or deactivate rules
+1. On the hEdge IoT Platform page, select Rules and workflows > Rule Editor.
+2. In the left pane of the Rule Designer page, select a node to design a rule.
+3. In the Configure Nodes pane, click the Rules tab. 
+4. In the Rules tab, perform one of the following steps:
+   * To activate a rule:
+      1. From the list of available rules, select an inactive rule to activate.
+      2. Click Activate.
+   * To deactivate a rule:
+      1. From the list of available rules, select an active rule to deactivate.
+      2. Click Deactivate.
+
+## To edit a rule
+1. On the hEdge IoT Platform page, deactivate the rule that yo uwant to edit.
+
 
 
 
