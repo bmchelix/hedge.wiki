@@ -115,3 +115,43 @@ The system enables all options by default. If you turn off these checkboxes, the
 1. Click a device profile on the device profile page.
 2. On the Edit device profile page, select a Contextual attributes pane.
 If integrated with third-party integration, hEdge IoT Platform displays the Business pane with all the predefined attributes (as the Read Only attribute).
+
+### To edit a device profile
+1. On the main dashboard of hEdge IoT Platform, select **Device management > Profile**.
+2. On the Device profiles page, click a profile name.
+3. In the View profile panel, click **Edit**. 
+4. In the Edit device profile panel, update the following fields:
+   * Manufacturer: Provide the manufacturer's name associated with the device type, if applicable. 
+   * Description: Specify the metric name related to the device profile. This metric serves as a critical attribute for the profile. 
+   * Model Number: Indicate the unit of measurement associated with the metric. This detail is essential for accurate data representation. 
+   * Label: Select the appropriate field type from the list corresponding to the metric. Options include Binary, Boolean, Float, Integer, and Unit.
+5. Click **Save**. 
+
+### To delete a device profile
+**Important**: Deleting a device profile, attribute, metric, or command might lead to unintended disruptions or loss of critical data within hEdge IoT Platform. Therefore, exercise caution and perform thorough assessments to prevent potential adverse effects on device management and operations.
+
+1. Confirm that no devices are dependent on or referencing this profile.
+2. Detach the device profile from all IoT devices.
+3. Perform the following steps to delete a device profile: 
+   1. On the Device profiles page, select a device profile, and click **Delete**.
+   2. In the warning message panel, click **OK**.
+4. Perform the following steps to delete a device attribute:
+   1. On the Edit device profiles page, select an attribute and click **Delete**.
+   2. In the warning message panel, click **OK**.
+5. Perform the following steps to delete a device metric:
+   1. On the Edit device profiles page, click the **Metrics** pane.
+   2. Select an attribute and click **Delete**.
+   3. In the warning message panel, click **OK**.
+
+## Managing IoT devices
+Managing IoT devices is a fundamental aspect of hEdge IoT Platform. Integrating your devices into hEdge IoT Platform involves various tasks and operations. This section outlines the key actions related to IoT device management. After you create a device profile, the next step is associating the IoT devices to the profile. In this section, you learn how to register a device and assign the device profile to the device.
+ 
+**Workflow for registering an IoT device and observing data**
+<img width="1130" height="672" alt="image" src="https://github.com/user-attachments/assets/cab411ad-e75c-438f-adc9-b0f0e3b7825d" />
+
+Before you begin, access the hEdge IoT Platform user interface. 
+
+### To register an IoT device
+
+
+
