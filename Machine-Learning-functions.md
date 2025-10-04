@@ -205,3 +205,21 @@ The table displays the list of algorithms with corresponding columns.
 By default, the system appends Copy to the end of the existing algorithm name.
    2. In the Description field, briefly describe the algorithm's purpose and intended use.
    3. Click Duplicate.
+
+## Handling overwritten Docker images
+The system continuously monitors the approved training and prediction images associated with custom models. If any of these images are overwritten without approval, the notification alerts you that the Docker image has been updated without authorization. The subsequent training and deployment processes will fail due to the unauthorized image change.
+
+### To manage overwritten images
+1. On the hEdge IoT Platform page, navigate to Intelligence and click Machine Learning.
+2. Click Manage Algorithm.
+The table displays the list of algorithm types with corresponding columns.
+3. Under the Status column heading, roll the mouse over the image-2025-1-29_15-23-49.png icon.
+4. Click the custom algorithm type (BYOA) to edit.
+5. Review the changes made to the overwritten image file, and perform one of the following tasks:
+   * If the changes are valid and acceptable, perform the following tasks:
+     1. Click Approve New Image & Save.
+The system displays the confirmation message.
+     2. Click Save.
+This system approves the updated Docker image and uses the updated image for training and deployment
+   * If you do not approve of the changes, revert the image in the registry to this version. The system requires the previously approved and valid Docker image. 
+
