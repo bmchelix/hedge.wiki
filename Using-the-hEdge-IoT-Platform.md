@@ -18,9 +18,14 @@ You can set up and adjust device profiles by making operations smoother, using r
 Complete the following tasks to create a device profile.
 1. Create a device profile.
 2. Configure device attributes. Device attributes have the intrinsic properties and characteristics of devices associated with the profile. Configuring the device attributes involves defining parameters, for instance, device ID, location, firmware version, and other details that provide an overview of the identity and context of the device.
-3. Configure downsampling intervals. You apply downsampling on edge nodes to reduce the data transmitted to the system. With this option, you configure devices to collect data more or less frequently than the profile's default. Some devices override this configuration based on protocols (for example, REST API) instead of relying on the system's collection intervals. By adjusting these settings, you balance capturing detailed data (higher sampling frequency, shorter collection interval) and reducing resource consumption (lower sampling frequency, longer collection interval). When configuring this option, the system applies to all metrics in the profile unless it overrides.  
+3. Configure downsampling intervals. You apply downsampling on edge nodes to reduce the data transmitted to the system. With this option, you configure devices to collect data more or less frequently than the profile's default. Some devices override this configuration based on protocols (for example, REST API) instead of relying on the system's collection intervals. By adjusting these settings, you balance capturing detailed data (higher sampling frequency, shorter collection interval) and reducing resource consumption (lower sampling frequency, longer collection interval). When configuring this option, the system applies to all metrics in the profile unless it is overridden.  
 4. Add device metrics. Metrics represent the measurable data points that the device generates. You customize the data collection process by editing metrics to capture key performance indicators, operational parameters, and relevant measurements contributing to informed decision-making. With accurate metric configuration, the device profile captures the essential data points for analysis and visualization.
-5. Add commands.
+5. Add commands. Commands are actions or instructions that hEdge IoT Platform sends to devices to trigger specific operations or functions on those devices. Unlike the Read/Write feature for metrics, the Command feature focuses on instructing devices to perform specific actions. While Read/Write metrics deal with data retrieval and configuration, commands control device management. In summary, commands in hEdge IoT Platform send instructions and actions to devices, whereas reading and writing metrics are primarily about data collection and configuration.
+Use commands for the following actions:
+   * turning on or off a device
+   * changing settings
+   * initiating a firmware update or performing any action that requires interaction with the device.
+Example: Here is an example of a Windmill of how fields in a command are configured for a command name updateMetrics, with read/write status set to read, and parameters are WristAngle, WristRotation, and Base Rotation. In this scenario, the updateMetrics command is configured as a read command, indicating that its purpose is to collect data from the sensors of the Windmill. hEdge IoT Platform collects data for three specific parameters: WristAngle, WristRotation, and BaseRotation. These parameters are essential for monitoring the current state and position of the Windmill. When you run this command, hEdge IoT Platform triggers the Windmill to provide the current values for these parameters. You monitor and analyze the orientation and position of the Windmill in real-time.
 6. View contextual attributes.
 
 The following sections provide more details on these tasks.
@@ -29,7 +34,7 @@ The following sections provide more details on these tasks.
 1. Get familiar with device attributes, metrics, and commands.
 2. Make sure you have the right roles assigned to manage profiles. 
 
-### To create a device profile:
+### To create a device profile
 1. On the main dashboard of hEdge IoT Platform, select **Device management > Profile**.
 2. On the Device profiles page, click **New profile**.
 3. In the New device profile panel, to add additional details to this profile, enter the following information:
@@ -50,7 +55,7 @@ hEdge IoT Platform displays the new device profile on the Device profile page. h
    3. Click **Save**.
 
 
-### To configure device attributes:
+### To configure device attributes
 1. On the device profile page, click the newly created device profile.
 2. On the Edit device profile page, select **Device attributes > New**. 
 3. In the New device attribute panel, enter the following information:
@@ -62,7 +67,7 @@ hEdge IoT Platform displays the new device profile on the Device profile page. h
   1. Click a device attribute.
   2. In the Edit device attribute panel, modify the fields and save your changes.
 
-### To configure aggregation and downsampling intervals:
+### To configure aggregation and downsampling intervals
 1. On the Device profile page, click a profile.
 2. On the Edit device profile page, select **Metrics**.
 3. On the **Metrics** tab, perform the following steps:
@@ -74,7 +79,7 @@ hEdge IoT Platform displays the new device profile on the Device profile page. h
       * **Max**: Selecting this option helps identify potential spikes or peaks in the metric. If checked, the system stores the minimum value observed for the metric within the collection interval, such as the lowest signal strength percentage recorded in 20 seconds. The system records the values as <_metric name_>_max. For example, if the metric is in temperature, then the system records the minimum temperature as temperature_max. 
 The system enables all options by default. If you turn off these checkboxes, the system stores only the latest value collected at the defined collection interval. 
 
-### To add device metrics:
+### To add device metrics
 1. On the Device profile page, click a profile.
 2. On the Edit device profile page, select **Metrics > New**.
 3. In the New metric panel, enter information in the following fields:
@@ -91,3 +96,17 @@ The system enables all options by default. If you turn off these checkboxes, the
 7. (_Optional_) To edit the device metric, perform the following steps:
    1. Click a device metric.
    2. In the Edit device attribute panel, modify the fields and click **Save**.
+
+### To add a command
+1. On the Device profile page, click the newly created device profile.
+2. On the Edit device profile page, select **Commands** and click **New**.
+3. In the New Command panel, perform the following steps:
+   1. In the **Command Name** field, enter a name in alphanumeric characters. For example, enter updateMetrics.
+   2. From the **Read/Write** list, select read-only. For example, select Read.
+   3. In the **Parameters** field, select one or more metric names from the available list.
+   4. Click **Add**.
+4. Repeat step 3 to add more commands.
+5. Click **Save**. You can modify all metrics, commands, and attributes before clicking Save, or click Save even if you decide to skip the remaining changes.
+6. (_Optional_) To edit the device command, perform the following steps:
+   1. Click a command.
+   2. In the Edit command panel, modify the fields and save your changes.  
