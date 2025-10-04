@@ -110,3 +110,8 @@ The system enables all options by default. If you turn off these checkboxes, the
 6. (_Optional_) To edit the device command, perform the following steps:
    1. Click a command.
    2. In the Edit command panel, modify the fields and save your changes.  
+
+### To view contextual attributes
+1. Click a device profile on the device profile page.
+2. On the Edit device profile page, select a Contextual attributes pane.
+If integrated with third-party integration, hEdge IoT Platform displays the Business pane with all the predefined attributes (as the Read Only attribute).
