@@ -67,22 +67,118 @@ These are static properties of a device, such as a host, device name, device mod
 These are dynamic measurements or readings from the device, such as speed, power output, temperature, etc.
          3. (_Optional_) Use the **Add selections from other device profiles** pane to combine the data from other profiles with this data.
 The system displays profiles only if matching profiles are available.
-
-## To define the collection interval and add filters
-1. In the Data collection interval pane, perform the following steps:
-   1. In the **Time period** field, specify the duration for training data. The default value is 0.25 seconds every day.
-   2. In the **Sample every** field, define how frequently you want to sample the data points within the specified time.
+2. Define the collection interval and add filters by performing the following steps: 
+   1. In the Data collection interval pane, perform the following steps:
+      1. In the **Time period** field, specify the duration for training data. The default value is 0.25 seconds every day.
+      2. In the **Sample every** field, define how frequently you want to sample the data points within the specified time.
 The appropriate sampling rate depends on the frequency of changes in your data. The default value is 10 seconds. 
-   3. Make sure that the Use same interval for prediction option is selected to make predictions after the system trains the model using the same time and sample rate.
-2. In the Data filter pane, perform the following steps based on specific criteria:
-   1. From the **Attribute** list, select the attribute to filter.
-   2. From the Operator list, select the comparison operator such as **Equals**, **Contains**, or **Excludes**. When managing filters, note the rules regarding operator options. To use an Equals filter for a specific attribute, do not employ Contains or Excludes for that attribute in another filter. To opt for Contains as the operator, use only Excludes for the attribute in another filter, and the converse is true.
-3. (_For the Anomaly algorithm type only_) Click the Health score reporting option to create a simplified view of health scores.
-4. Click Save. The system checks if enough data is available based on the selected criteria. If sufficient data is available, you can see a message on the Data configuration tab
-5. Click Preview data to preview the data used for training and validate that the data is correct and complete.
-6. (_Optional_) Click Download-ready to download the trained data.
+      3. Make sure that the Use same interval for prediction option is selected to make predictions after the system trains the model using the same time and sample rate.
+   2. In the Data filter pane, perform the following steps based on specific criteria:
+      1. From the **Attribute** list, select the attribute to filter.
+      2. From the Operator list, select the comparison operator such as **Equals**, **Contains**, or **Excludes**. When managing filters, note the rules regarding operator options. To use an Equals filter for a specific attribute, do not employ Contains or Excludes for that attribute in another filter. To opt for Contains as the operator, use only Excludes for the attribute in another filter, and the converse is true.
+   3. (_For the Anomaly algorithm type only_) Click the Health score reporting option to create a simplified view of health scores.
+   4. Click Save. The system checks if enough data is available based on the selected criteria. If sufficient data is available, you can see a message on the Data configuration tab
+   5. Click Preview data to preview the data used for training and validate that the data is correct and complete.
+   6. (_Optional_) Click Download-ready to download the trained data.
 **Note**: To enable the button, you must first click Download data to begin data collection. Once the collection is complete, Download Ready appears in green, indicating the download is available.  This process is required the first time and after any configuration changes.
-7. (_Optional_) Click Revert changes to undo any changes made on this screen.
+   7. (_Optional_) Click Revert changes to undo any changes made on this screen.
 
+## Training a new ML model
+ML models are trained on data to identify patterns and relationships. These learned patterns enable the models to make predictions or decisions on new, unseen data. Once trained, ML models can automate tasks and optimize operations. Use the Train & deploy tab to begin the training process and subsequently deploy your model.
 
+### Before you begin
+* Make sure you have a zip file containing a script.
+* If you have a trained model externally, you must package the saved model files, such as weights, architecture, and so on, into a ZIP file containing a script that performs the training with any necessary data files, configuration files, or dependencies. The ZIP file must not exceed 20.00 MB.
 
+### To train a new ML model
+1. In the ML Model, click the Train & deploy tab.
+2. In the Train & deploy tab, click Train new version and perform the following steps:
+   1. In the Training name field, enter a descriptive name for this training run or model version.
+This name helps you identify this specific training instance in the future. Use a name that reflects the specific data for training.
+   2. Click Attach a file to open a file browser and then select the ZIP file from your local system.
+A zip file must contain a script that performs the training with any necessary data files, configuration files, or dependencies. If you have a trained model externally, you can package the saved model files, such as weights, architecture, and so on, into a ZIP file containing a script that performs the training with any necessary data files, configuration files, or dependencies. The ZIP file must not exceed 100.00 MB.
+   3. Click Train.
+The system uploads the ZIP file and initiates the training process or deployment of the pre-trained model.
+You can see the model in the list on the Train & deploy tab.
+   4. Monitor the training progress in the Training status column.
+The following list describes the training statuses: 
+   * **New**: The ML model is newly created but has not yet undergone training. The model is in its initial state and has not started learning from the provided data.
+   * **TrainingInProgress**: The ML model is now undergoing training. The model is actively learning patterns and relationships from the provided training data.
+   * **TrainingCompleted**: The ML model's training process is complete. The model has finished learning from the training data and is ready for use in making predictions or analyses.
+   * **TrainingFailed**: The ML model's training process failed. The model needs to be investigated for errors and corrected accordingly. 
+   5. Wait for the Training status to show Completed before deploying the model.
+
+## To deploy ML models
+1. Click Manage deployments.
+The system displays one of the following statuses:
+   * **Last status**: Shows the model's current deployment status on that specific node. Examples include ModelDeployed and ReadyToDeploy.
+   * **Node host**: Shows the hostname or identifier of the node.
+   * **Last version**: Indicates the previous version of the model that was deployed to that node.
+2. In the Deploy tab, select one or more nodes to deploy with ReadytoDeploy status.
+3. Click Deploy.
+The system initiates the deployment process to the selected nodes.
+4. Observe the last status column in the table to see the updates that reflect the deployment progress.
+The system displays statuses such as Deploying while the deployment is in progress. After the deployment is complete, the system displays the ModelDeployed status.
+5. Return to the Train & deploy tab to monitor the overall deployment status in the Deployment status column of the version table.
+
+## (_Optional_) Configuring the event setup
+With this option, you to define rules that trigger events (alerts) based on the model's predictions (anomaly scores). 
+
+### Before you begin
+* Make sure that you configure the Machine Learning model in hEdge IoT Platform. 
+* Make sure that you completed the training process for the specific machine learning model.
+
+### To configure the event setup for Anomaly, Time Series, and Regression
+1. On the Train & deploy tab, click Event Setup.
+2. In the Event name field, enter a descriptive name for the event.
+3. In the Description field, briefly describe what this event signifies.
+4. In the Severity & Conditions pane, perform the following steps to define the severity and conditions that trigger events at different severity levels:
+   1. Select the severity level by checking Minor, Major, or Critical options to enable each severity.
+The Prediction field indicates that the condition is based on the model's prediction for each enabled severity level.
+   2. From the Select list, select an operator, such as Between, Greater than, and Less than.
+   3. In the From field, enter the numerical value(s) for the comparison.
+   4. In the Stabilization period, input a value in the Repeating Occurrences field to specify how often the system must meet the condition consecutively before triggering an event.
+For example, if you set the value to 1, hEdge IoT Platform triggers an event immediately when it meets the condition. If you set the value to 3, the condition must be valid for three consecutive data points before hEdge IoT Platform triggers an event. By doing so, you can avoid spurious alerts due to momentary fluctuations.
+5. Click Save.
+
+### To configure the event setup for Anamoly, Time Series, and Regression
+1. On the Train & deploy tab, click Event Setup.
+2. In the Event name field, enter a descriptive name for the event.
+3. In the Description field, briefly describe what this event signifies.
+4. In the Severity pane, perform the following steps to define the severity that trigger events at different severity levels:
+   1. Select the severity level, selecting Minor, Major, or Critical options to enable each severity.
+The Prediction field indicates that the condition is based on the model's prediction for each enabled severity level.
+   2. In the Condition pane, to specify the criteria that must be met for the event to be triggered, perform the following steps:
+      1. In the Status field, enter a status and then select an operator, such as Greater than, Equal to, or Less than.
+The status field represents the classification result from the ML model. It indicates the predicted state based on input features, for example Normal, Anomalous, Warning, or Failed.
+      2. In the Confidence field, enter a numerical value(s) for the comparison and select an operator, such as Greater than, Equal to, or Less than.
+   3. A numerical value, for instance 0.6, represents the model's confidence in its prediction. A higher value indicates greater certainty in the classification.In the Stabilization period, input a value in the Repeating Occurrences field to specify how often the system must meet the condition consecutively before triggering an event.
+5. Click Save.
+
+## To delete an ML model
+1. Make sure that that trained model is not attached to any device profiles.
+2. In hEdge IoT Platform, navigate to Intelligence and click Machine Learning.
+3. Select one or more model checkboxes and click Delete.
+The system displays a prompt to confirm the deletion action.
+4. Click Delete.
+The system removes the deleted ML model from the list. 
+
+## To duplicate an ML model
+1. In hEdge IoT Platform, navigate to Intelligence and click Machine Learning.
+2. Select a model to duplicate from the list and then click Duplicate model.
+3. In the cloned model panel, perform the following steps:
+   1. In the Name field, rename the model's name.
+   2. By default, the system appends Copy to the end of the existing model name.
+   3. (Optional) In the Description field, briefly describe the model's purpose and intended use.
+   4. Click Duplicate.
+The system displays the newly created ML model in the list. 
+
+## To undeploy an ML model
+1. In the Intelligence > Machine Learning page, click the model name to detach the trained data from the node.
+2. Click the Train & Deploy tab.
+3. Click Manage deployments.
+4. In the Manage deployments side panel, click the Undeploy tab.  
+5. Select one or more nodes with the ModelDeployed status.
+6.  Click Undeploy.
+The system begins the model-detaching process from the selected nodes. Once the process is complete, the selected nodes move back to the Deploy tab.
+Return to the Train & deploy tab to monitor the overall deployment status in the Deployment status column of the version table.
