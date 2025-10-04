@@ -35,24 +35,7 @@ These conditions are based on various device metrics or events.
    2. Select the appropriate metric, event, or data source on which hEdge IoT Platform must apply the rule.
    3. Set the condition parameters, such as threshold values or specific event triggers.
 Use logical operators to define complex conditions if necessary.
-The following is an example of an SQL query with various use cases covering metrics, attributes, and contextual data:
-<img width="1385" height="373" alt="image" src="https://github.com/user-attachments/assets/d28c7f44-87ae-414a-9a6b-facc5f58e35e" />
-This query monitors the gearbox oil levels in xxxx wind turbines. It identifies turbines with critically low oil levels (below 90%) within 30-second intervals. The following list breaks down the query with a description: 
-      * SELECT
-         * meta(deviceName): Extracts the device name (the wind turbine's ID) and labels it as the device.
-         * to_json(meta(tags)): Takes the metadata tags associated with each data point and converts them into a JSON object labeled ctxData.
-         * json_path_query(ctxData, 'city'): Extracts the 'city' value from the ctxData JSON object.
-         * meta(profileName): Retrieves the profile name ("WindTurbine" in this case) and labels it as a profile.
-         * avg(GenGearOilLevelPercent): Calculates the average gearbox oil level percentage.
-      * FROM
-         * enrichedStream: Specifies that the data is being fetched from a stream named enrichedStream. This stream likely contains real-time sensor data from the wind turbines.
-      * WHERE
-         * PROFILE = "WindTurbine": Filters the data to include only records related to wind turbines.
-         * city = "xxxx": Further filters the data to focus on turbines located in xxxx.
-         * GROUP BY device, profile, ctxData, city, TUMBLINGWINDOW(ss, 30): Groups the data by device, profile, context data (including city), and a 30-second tumbling window. This means the query analyzes each turbine's oil level data in 30-second chunks.
-         * HAVING avg(GenGearOilLevelPercent) < 90.0: Filters the results to show only those groups (turbines and time intervals) where the average oil level is below 90%.
-The query gathers and processes data for wind turbine devices in xxxx from the enrichedStream data source. It groups the data into 30-second intervals and calculates each group's average gear oil level percentage. It then filters the results to include only those with an average gear oil level percentage below 90. Finally, it selects and renames specific metadata fields, converting and extracting JSON data as required. It allows for the monitoring and analyzing wind turbine performance, specifically focusing on those with potentially low gear oil levels within a specific geographic location and profile type. It provides valuable insights for maintenance and operational purposes.
-   3. In the Actions tab, perform the following steps:
+   4. In the Actions tab, perform the following steps:
       1. To create a new event, perform the following steps:
          1. Select New action > Event.
          2. In the Event panel, complete the following mandatory fields.
