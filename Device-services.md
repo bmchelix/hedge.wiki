@@ -4,7 +4,8 @@ Managing device services is an essential aspect of EdgeX Foundry. It provides a 
 
 ## Using open-source device services
 Open-source device services are developed and provided as part of the open-source EdgeX environment. These services are freely available, modifiable, and distributable under an open-source license, allowing developers and organizations to leverage, customize, and contribute to them. Open-source device services enable interoperability and flexibility in the EdgeX ecosystem.
-**To use a device service**
+
+### To use a device service
 1. Select the appropriate open-source device service based on your device type to use these services.
 2. Navigate to the user documentation for the available open-source device services.
 3. Follow the instructions to integrate the selected open-source device service into your deployment.
@@ -12,3 +13,22 @@ This step involves configuring the service with device-specific details, such as
 4. Install the new device service.
 This step ensures seamless communication between your devices and the environment.
 5. Verify the integration by checking device readings, commands, and interactions through the hEdge IoT Platform user interface.
+
+## Developing a device service
+Developing a custom device service is essential in specific scenarios where the existing open-source device services might not fully meet the specific requirements of a particular device or IoT ecosystem.
+
+### To develop a device service
+1. Refer to the user documentation for guidance about developing custom device services.
+2. Understand the EdgeX device service architecture, interfaces, and coding conventions outlined in the documentation.
+3. Use the SDKs, libraries, and sample code to encourage the development of your custom device service; customize the service logic to handle device-specific functionalities, data formats, and communication protocols.
+4. Test your custom device service in a controlled environment to make sure it communicates with your devices and adheres to standards.
+5. Package your custom device service for deployment in the hEdge IoT Platform environment.
+The device service must connect to the device instance to collect the data. The connectivity details depend on the protocol to enable the device UI to support protocol-specific inputs.
+6. Add the following configuration to the device service:
+<img width="1416" height="153" alt="image" src="https://github.com/user-attachments/assets/a3cb8239-3604-4620-82da-f0654f4a24be" />
+Example:
+<img width="1405" height="154" alt="image" src="https://github.com/user-attachments/assets/314c1d41-2455-4b2f-b9a0-49e7e402f3da" />
+7. Update the device service source code to read the above configuration.  
+
+
+
