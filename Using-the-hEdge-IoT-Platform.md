@@ -22,9 +22,9 @@ Complete the following tasks to create a device profile.
 4. Add device metrics. Metrics represent the measurable data points that the device generates. You customize the data collection process by editing metrics to capture key performance indicators, operational parameters, and relevant measurements contributing to informed decision-making. With accurate metric configuration, the device profile captures the essential data points for analysis and visualization.
 5. Add commands. Commands are actions or instructions that hEdge IoT Platform sends to devices to trigger specific operations or functions on those devices. Unlike the Read/Write feature for metrics, the Command feature focuses on instructing devices to perform specific actions. While Read/Write metrics deal with data retrieval and configuration, commands control device management. In summary, commands in hEdge IoT Platform send instructions and actions to devices, whereas reading and writing metrics are primarily about data collection and configuration.
 Use commands for the following actions:
-   * turning on or off a device
-   * changing settings
-   * initiating a firmware update or performing any action that requires interaction with the device.
+   * Turning on or off a device
+   * Changing settings
+   * Initiating a firmware update or performing any action that requires interaction with the device.
 Example: Here is an example of a Windmill of how fields in a command are configured for a command name updateMetrics, with read/write status set to read, and parameters are WristAngle, WristRotation, and Base Rotation. In this scenario, the updateMetrics command is configured as a read command, indicating that its purpose is to collect data from the sensors of the Windmill. hEdge IoT Platform collects data for three specific parameters: WristAngle, WristRotation, and BaseRotation. These parameters are essential for monitoring the current state and position of the Windmill. When you run this command, hEdge IoT Platform triggers the Windmill to provide the current values for these parameters. You monitor and analyze the orientation and position of the Windmill in real-time.
 6. View contextual attributes.
 
