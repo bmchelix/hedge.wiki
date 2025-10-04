@@ -30,5 +30,31 @@ Example:
 <img width="1405" height="154" alt="image" src="https://github.com/user-attachments/assets/314c1d41-2455-4b2f-b9a0-49e7e402f3da" />
 7. Update the device service source code to read the above configuration.  
 
+## Installing the new device service
+The installation process for a device service using the hEdge IoT Platform Software Development Kit (SDK) involves several steps for seamless integration and operation in the hEdge IoT Platform ecosystem.
+
+### Before you begin
+1. Make sure that you have a hEdge IoT Platform instance. 
+2. Gather necessary information about the device service, including communication protocols, device-specific parameters, and any required configurations.
+
+### To install a new device service
+1. Use the hEdge IoT Platform SDK to build a device service container image customized to the specific requirements of the device.
+2. Modify the Docker Compose file (**docker-compose-node.yaml**) to include the service definition for the newly built device service.
+3. Add essential configuration parameters, entry points, volumes, and startup commands to the service definition in the Docker Compose file.
+Adhere to a consistent naming convention by prefixing the service, container, and host names with device-. For example: device-rest
+4. Append the service name and associated IP address (127.0.0.1) to the /etc/hosts file on the node machine.
+This step ensures proper name resolution.
+5. Start the service by executing the following command: 
+--------------------------------
+make run env=node <service name>
+--------------------------------
+This command starts and operationalizes the device service in the hEdge IoT Platform environment.
+
+### Sample Docker Compose entry
+This sample Docker Compose entry showcases the configuration for a device service named device-xyz, including command parameters, environment variables, network settings, and volume mappings.
+---------------------------------
+
+***
+
 
 
