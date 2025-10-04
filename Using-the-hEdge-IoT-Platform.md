@@ -149,9 +149,24 @@ Managing IoT devices is a fundamental aspect of hEdge IoT Platform. Integrating 
 **Workflow for registering an IoT device and observing data**
 <img width="1130" height="672" alt="image" src="https://github.com/user-attachments/assets/cab411ad-e75c-438f-adc9-b0f0e3b7825d" />
 
-Before you begin, access the hEdge IoT Platform user interface. 
+Perform the following steps to manage IoT devices:
+1. Register an IoT device.
+2. Adjust the device attributes.
+3. Add data collection events.
+4. Associate child devices.
 
 ### To register an IoT device
-
+1. Open a web browser and enter the URL or IP address of hEdge IoT Platform.
+2. On the hEdge IoT Platform user interface, log in with your user credentials.
+3. In the hEdge IoT Platform user interface, select **Device management > Devices**.
+4. In the Devices panel, click **New device**.
+5. In the New device panel, enter the following information:
+   * **Name**: Enter a custom name or a descriptive name to identify the device. Make sure the device name is alphanumeric characters and underscores (_). This field represents the user-defined name or label for the IoT device. This name also helps users identify and refer to the device in the system.
+   * (_Optional_) **Description**: Use this optional field to add more information about the IoT device. The description might include device specifications, usage notes, or any other relevant information that helps understand the purpose or function of a device.
+Node: Select a node responsible for collecting the data from the list. Use this option to assign the device to a particular node. This field refers to a specific edge node or device gateway with which the IoT device is associated. In many IoT systems, especially those by using edge computing, multiple nodes might exist, each responsible for managing a set of devices. When you select a node from the list, the system displays the host ID of the node next to the node ID.
+Contact your system administrator if you do not find a node in the list.
+   * **Device service**: Select the device service from the list. You must assign the correct device service to make sure integration and data exchange. The field specifies the device service or communication protocol the IoT device uses to interact with hEdge IoT Platform. Device services handle the communication, data collection, and control functions for specific types of devices. After you add a new device service to your environment, the new device service displays in the list.
+   * **Profile**: Select a device profile from the list to assign to the device. This field associates the IoT device with a predefined device profile or template you created in Managing device profiles. The device profile defines a specific device type or model's capabilities, configurations, and behavior. Make sure that you manage the devices with similar characteristics consistently.
+6. Click **Add**.
 
 
