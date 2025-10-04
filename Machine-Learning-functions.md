@@ -182,3 +182,26 @@ The system displays the newly created ML model in the list.
 6.  Click Undeploy.
 The system begins the model-detaching process from the selected nodes. Once the process is complete, the selected nodes move back to the Deploy tab.
 Return to the Train & deploy tab to monitor the overall deployment status in the Deployment status column of the version table.
+
+## To delete algorithms
+1. Make sure that you have not attached the algorithm to any configurations. 
+2. On the hEdge IoT Platform page, navigate to Intelligence and click Machine Learning.
+3. Click Manage Algorithm.
+The table displays the list of algorithms with corresponding columns.
+4. Select one or more non-prebuilt algorithms to delete from the list and click Delete.
+The system displays a prompt to confirm the delete action.
+5. Click Delete.
+
+## Duplicating an algorithm
+BMC ships with pre-built algorithms for basic common tasks. However, these may not be ideal for all data or specific needs. If you want slightly different versions of the same algorithm type for different datasets or specific use cases, you can clone the algorithm and modify the algorithm, to suit your requirements without starting from scratch each time.
+
+### To duplicate an algorithm
+1. On the hEdge IoT Platform page, navigate to Intelligence and click Machine Learning.
+2. Click Manage Algorithm.
+The table displays the list of algorithms with corresponding columns.
+3. Select an algorithm to duplicate from the list and then click Duplicate algorithm.
+4. In the Duplicate algorithm popup, do the following:
+   1. In the Name field, rename the algorithm for easy
+By default, the system appends Copy to the end of the existing algorithm name.
+   2. In the Description field, briefly describe the algorithm's purpose and intended use.
+   3. Click Duplicate.
