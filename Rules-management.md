@@ -118,8 +118,21 @@ You can activate the rule when you want to:
       2. Click Deactivate.
 
 ## To edit a rule
-1. On the hEdge IoT Platform page, deactivate the rule that yo uwant to edit.
+1. On the hEdge IoT Platform page, deactivate the rule that you want to edit.
+2. On the left pane of the Rule Designer page, select a node.
+3. In the Configure Nodes pane, click the Rules tab. 
+4. In the Rules tab, locate the node to edit and click the node. 
+5. Modify the rule conditions, actions, or any other parameters as needed.
+6. Click Save.
 
+## To delete a rule
+1. On the hEdge IoT Platform page, deactivate the rule that you want to delete.
+2. On the hEdge IoT Platform page, select Rules and workflows > Rule Editor.
+3. On the left pane of the Rule Designer page, select a node. 
+4. In the Configure Nodes pane, click the Rules tab.  
+5. In the Rules tab, select a node and click Delete. 
+hEdge IoT Platform displays the confirmation panel.
+6. Click Yes.
 
 
 
