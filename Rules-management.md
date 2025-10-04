@@ -35,57 +35,57 @@ These conditions are based on various device metrics or events.
    2. Select the appropriate metric, event, or data source on which hEdge IoT Platform must apply the rule.
    3. Set the condition parameters, such as threshold values or specific event triggers.
 Use logical operators to define complex conditions if necessary.
-   4. In the Actions tab, perform the following steps:
-      1. To create a new event, perform the following steps:
-         1. Select New action > Event.
-         2. In the Event panel, complete the following mandatory fields.
+8. In the Actions tab, perform the following steps:
+   1. To create a new event, perform the following steps:
+     1. Select New action > Event.
+     2. In the Event panel, complete the following mandatory fields.
 These actions include sending notifications, generating events, or triggering workflows:
-            * **Name**: This field specifies a user-friendly name for the mapped data point.
-            * **Message**: This field defines a path name or reference to locate the event message's data. It leverages a dot notation syntax.
+         * **Name**: This field specifies a user-friendly name for the mapped data point.
+         * **Message**: This field defines a path name or reference to locate the event message's data. It leverages a dot notation syntax.
 In dashboards or alerts, furnish a concise description of the detected issue. It is crucial to include the device name associated with the event generation. Use the GoTemplate notation for dynamic value population to insert the actual device name, such as {{.device}}. hEdge IoT Platform replaces the content in the brackets with the value you define in the rule.
-            * **Device name**: This field specifies the name of the device that generated the event message. The system uses the default value from {{.device}} with the actual device name by using the GoTemplate notation.
-            * **Severity**: This field assigns a severity level to the event message. The drop-down menu contains predefined options like High, Low, and Medium.
-            * **Correlation ID**: This field assigns a unique identifier to the event message to aid tracking and correlation, such as rule and device instance. The message element reference using dot notation displays this field.
+          * **Device name**: This field specifies the name of the device that generated the event message. The system uses the default value from {{.device}} with the actual device name by using the GoTemplate notation.
+          * **Severity**: This field assigns a severity level to the event message. The drop-down menu contains predefined options like High, Low, and Medium.
+          * **Correlation ID**: This field assigns a unique identifier to the event message to aid tracking and correlation, such as rule and device instance. The message element reference using dot notation displays this field.
 The correlation ID is crucial for correlating events and subsequent actions, such as closing events or creating tickets.
-            * **Related metric**: This field includes the metric's name whose threshold is used in the rule.
-            * **Actual value**: This field captures the specific value extracted from the event message. The message element reference using dot notation is displayed in this field. For example {{.oilLevel}}).
-            * **(Optional) Threshold**: This field might define a threshold value for the data point extracted from the message. If the actual value exceeds the threshold, it might trigger an alert or notification.
-            * **(Optional) Status**: This field shows the current status of the event message. The drop-down menu contains predefined options such as open and closed.
-            * **(Optional) Unit**: This field specifies the unit of measurement for the data point extracted from the message.
-            * **Additional Data**: This field provides additional information about the generated event (for example, Location). It supports name-value pairs with dynamic values.
+          * **Related metric**: This field includes the metric's name whose threshold is used in the rule.
+          * **Actual value**: This field captures the specific value extracted from the event message. The message element reference using dot notation is displayed in this field. For example {{.oilLevel}}).
+          * **(Optional) Threshold**: This field might define a threshold value for the data point extracted from the message. If the actual value exceeds the threshold, it might trigger an alert or notification.
+          * **(Optional) Status**: This field shows the current status of the event message. The drop-down menu contains predefined options such as open and closed.
+          * **(Optional) Unit**: This field specifies the unit of measurement for the data point extracted from the message.
+          * **Additional Data**: This field provides additional information about the generated event (for example, Location). It supports name-value pairs with dynamic values.
 We recommend leaving the current configuration in the Advanced Options tab as is.
-         3. Click Save.
-         4. hEdge IoT Platform generates a fresh event incorporating user-specified details such as a name and additional information. This event is subsequently accessible for viewing in the Dashboards. To automate responses to specific events, you must have the option to design a workflow activated on the reception of this particular event. For example, you can establish a dedicated workflow for creating a work order triggered by detecting a low oil level.
-      2. To add a REST API, perform the following steps:
-         1. Click New action > Call Rest API.
-         2. In the Call Rest API panel, complete the following mandatory fields. These actions include sending notifications, generating events, or triggering workflows:
-            * **Name**: Provide a unique identifier for the HTTP sink to distinguish it from others in the configuration.
-            * **Request Method**: Select the HTTP method for the request, such as GET, POST, PUT, HEAD, or DELETE.
-            * **URL**: Enter the Uniform Resource Locator (URL) that indicates the endpoint where the HTTP request will be directed.
-            * **Omit Empty Results**: Set to true to make sure that if the SELECT result is empty, the output will not feed into the sink operator.
-            * **Send Single Results**: Use to configure how the output messages are received. If set to false, the output message will be in the format {“result”:”${the string of the received message}”}.
-            * **Data Template**: Use the Golang template (format string) to specify the output data format. The input for the template is the sink message, which is always an array of maps. The raw input will be considered the data if no data template is specified. For instance: 
+       3. Click Save.
+       4. hEdge IoT Platform generates a fresh event incorporating user-specified details such as a name and additional information. This event is subsequently accessible for viewing in the Dashboards. To automate responses to specific events, you must have the option to design a workflow activated on the reception of this particular event. For example, you can establish a dedicated workflow for creating a work order triggered by detecting a low oil level.
+    2. To add a REST API, perform the following steps:
+       1. Click New action > Call Rest API.
+       2. In the Call Rest API panel, complete the following mandatory fields. These actions include sending notifications, generating events, or triggering workflows:
+          * **Name**: Provide a unique identifier for the HTTP sink to distinguish it from others in the configuration.
+          * **Request Method**: Select the HTTP method for the request, such as GET, POST, PUT, HEAD, or DELETE.
+          * **URL**: Enter the Uniform Resource Locator (URL) that indicates the endpoint where the HTTP request will be directed.
+          * **Omit Empty Results**: Set to true to make sure that if the SELECT result is empty, the output will not feed into the sink operator.
+          * **Send Single Results**: Use to configure how the output messages are received. If set to false, the output message will be in the format {“result”:”${the string of the received message}”}.
+          * **Data Template**: Use the Golang template (format string) to specify the output data format. The input for the template is the sink message, which is always an array of maps. The raw input will be considered the data if no data template is specified. For instance: 
 The JSON body structure of a REST API refers to the format in which data is organized and represented when making requests or receiving responses to and from a RESTful web service. It adheres to the JSON (JavaScript Object Notation) format, a lightweight data interchange format.
 The structure depends on the specific requirements of the REST API and the data it deals with.
-            * **Headers**: Use additional headers for the HTTP request to provide extra information about the request or the client in the key value format.
+          * **Headers**: Use additional headers for the HTTP request to provide extra information about the request or the client in the key value format.
 **Important**: We recommend leaving the current configuration in the Advanced Options tab as is.
-      3. To add a Log, perform the following steps:
-         1. Select New action > Log.
-         2. In the Log panel, complete the following mandatory fields to resolve:
-   3. In the Options tab, perform the following steps:
-         1. To use the event time as the time stamp for rule evaluation, click the Use Event Time as Timestamp toggle (noun) key.
-         2. In the Late Tolerance (ms) field, specify the acceptable latency tolerance in milliseconds.
-         3. In the Buffer Length field, set the buffer length for handling incoming events.
-         4. In the Check Point Interval (ms) field, define the checkpoint interval in milliseconds.
-         5. To add metadata in the actions that the rule triggers, click the Send Metadata to Actions toggle key.
-         6. In the Concurrency field, configure the concurrency settings based on your requirements.
-         7. In the QoS list, select the appropriate quality of service (QoS) level for rule execution.
-   4. To save and enable the rule:
-         1. After configuring the rule conditions and actions, save the rule.
-         2. Enable the rule to monitor your IoT ecosystem's specified metrics or events.
-   5. To test and monitor:
-         1. Test the rule by generating sample data or events that match the defined conditions.
-         2. Monitor the rule's performance and make sure that it responds as expected.
+    3. To add a Log, perform the following steps:
+       1. Select New action > Log.
+       2. In the Log panel, complete the following mandatory fields to resolve:
+ 9. In the Options tab, perform the following steps:
+       1. To use the event time as the time stamp for rule evaluation, click the Use Event Time as Timestamp toggle (noun) key.
+       2. In the Late Tolerance (ms) field, specify the acceptable latency tolerance in milliseconds.
+       3. In the Buffer Length field, set the buffer length for handling incoming events.
+       4. In the Check Point Interval (ms) field, define the checkpoint interval in milliseconds.
+       5. To add metadata in the actions that the rule triggers, click the Send Metadata to Actions toggle key.
+       6. In the Concurrency field, configure the concurrency settings based on your requirements.
+       7. In the QoS list, select the appropriate quality of service (QoS) level for rule execution.
+10. To save and enable the rule:
+       1. After configuring the rule conditions and actions, save the rule.
+       2. Enable the rule to monitor your IoT ecosystem's specified metrics or events.
+11. To test and monitor:
+       1. Test the rule by generating sample data or events that match the defined conditions.
+       2. Monitor the rule's performance and make sure that it responds as expected.
 
 
 
