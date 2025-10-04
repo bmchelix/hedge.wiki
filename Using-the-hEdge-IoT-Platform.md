@@ -198,3 +198,19 @@ You need not perform any steps in the Contextual Attributes tab. hEdge IoT Platf
    * **Select a profile or Select tags**: Select a device profile or a label to which you have attached to the child device from the list. For example, if you have associated a child device with a profile, select the attached device profile from the list. 
    * **Selected child devices**: Click the checkboxes to select one or more child devices. Each checkbox represents a child device you intend to associate with the parent device. The selection of child devices depends on your specific use case and requirements. For example, you select multiple child devices because they share a common purpose or location and manage them collectively as part of the parent device ecosystem.
 4. Click **Add**.
+
+## Device services
+A device service is a software module for interacting with and managing a specific type or group of devices in the IoT environment. Device services abstract the complexities of device communication, ensuring a standardized and seamless integration of diverse devices into the hEdge IoT Platform environment.
+
+Managing device services is an essential aspect of EdgeX Foundry. It provides a centralized mechanism for handling interactions between devices and the environment. Device services also establish communication between microservices and the physical devices in the IoT ecosystem. These services make sure integration, data flow, and control over the connected devices. 
+
+### Using open-source device services
+Open-source device services are developed and provided as part of the open-source EdgeX environment. These services are freely available, modifiable, and distributable under an open-source license, allowing developers and organizations to leverage, customize, and contribute to them. Open-source device services enable interoperability and flexibility in the EdgeX ecosystem.
+**To use a device service**
+1. Select the appropriate open-source device service based on your device type to use these services.
+2. Navigate to the user documentation for the available open-source device services.
+3. Follow the instructions to integrate the selected open-source device service into your deployment.
+This step involves configuring the service with device-specific details, such as communication protocols, data formats, and connection settings. 
+4. Install the new device service.
+This step ensures seamless communication between your devices and the environment.
+5. Verify the integration by checking device readings, commands, and interactions through the hEdge IoT Platform user interface.
