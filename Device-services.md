@@ -44,17 +44,42 @@ The installation process for a device service using the hEdge IoT Platform Softw
 Adhere to a consistent naming convention by prefixing the service, container, and host names with device-. For example: device-rest
 4. Append the service name and associated IP address (127.0.0.1) to the /etc/hosts file on the node machine.
 This step ensures proper name resolution.
-5. Start the service by executing the following command: 
---------------------------------
+5. Start the service by executing the following command:
+***
 make run env=node <service name>
---------------------------------
+***
 This command starts and operationalizes the device service in the hEdge IoT Platform environment.
 
 ### Sample Docker Compose entry
 This sample Docker Compose entry showcases the configuration for a device service named device-xyz, including command parameters, environment variables, network settings, and volume mappings.
----------------------------------
+***
+yaml
+device-xyz:
+  command: /device-xyz -cp=consul.http://${CURRENT_HEDGE_NODE_SERVER_NAME}:8500 --registry --confdir=/res
+  container_name: device-xyz
+  entrypoint:
+    - /tmp/hedge-scripts/hedge_device_service_wait_install.sh
+  environment:
+    <<: *x-edgex-env-variables
+    SERVICE_HOST: device-xyz
+  hostname: device-xyz
+  image:attach:internal:IT-Operations-Management.Operations-Management.HelixedgeGithubdev.Using.Device-management.Device-services.Installing-the-new-device-service.WebHome@filename ${REGISTRY}hedge-device-xyz:${DOCKER_TAG:-latest}
+  networks:
+    - edgex-network
+  ports:
+    - "127.0.0.1:<service port>:<service port>"
+  read_only: true
+  restart: always
+  security_opt:
+    - no-new-privileges:true
+  user: 2002:2001
+  volumes:
+    - edgex-init:/edgex-init:ro,z
+    - hedge-scripts:/tmp/hedge-scripts:ro,z
+    - /tmp/edgex/secrets/device-xyz:/tmp/edgex/secrets/device-xyz:ro,z
 
 ***
+
 
 
 
