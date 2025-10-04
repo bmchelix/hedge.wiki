@@ -66,9 +66,7 @@ We recommend leaving the current configuration in the Advanced Options tab as is
             * **Send Single Results**: Use to configure how the output messages are received. If set to false, the output message will be in the format {“result”:”${the string of the received message}”}.
             * **Data Template**: Use the Golang template (format string) to specify the output data format. The input for the template is the sink message, which is always an array of maps. The raw input will be considered the data if no data template is specified. For instance: 
 The JSON body structure of a REST API refers to the format in which data is organized and represented when making requests or receiving responses to and from a RESTful web service. It adheres to the JSON (JavaScript Object Notation) format, a lightweight data interchange format.
-The structure depends on the specific requirements of the REST API and the data it deals with. Here's a generic example of what a JSON body structure might look like:
-<img width="433" height="277" alt="image" src="https://github.com/user-attachments/assets/f3607ca1-5410-4b70-8a48-63ed7ef8938d" />
-In the context of hEdge IoT Platform, when configuring a REST API sink, you would provide the JSON body structure of the REST API endpoint to which you want to send data. The placeholders in double curly braces (for example., {{.device}}) are used for the dynamic substitution of values from the actual data received by the rule. The structure would depend on the requirements and expected input of the specific REST API you are integrating.
+The structure depends on the specific requirements of the REST API and the data it deals with.
             * **Headers**: Use additional headers for the HTTP request to provide extra information about the request or the client in the key value format.
 **Important**: We recommend leaving the current configuration in the Advanced Options tab as is.
       3. To add a Log, perform the following steps:
