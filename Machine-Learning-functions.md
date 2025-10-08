@@ -223,3 +223,18 @@ The system displays the confirmation message.
 This system approves the updated Docker image and uses the updated image for training and deployment
    * If you do not approve of the changes, revert the image in the registry to this version. The system requires the previously approved and valid Docker image. 
 
+### Deleting an algorithm
+You can delete the custom and cloned algorithms from the hEdge IoT Platform environment. Use caution before deleting the algorithm as you cannot restore it once deleted from the system.  
+You can not pre-built algorithms from the system.
+
+### To delete an algorithm
+1. Make sure that you can not pre-built algorithms from the system.
+2. On the hEdge IoT Platform page, navigate to **Intelligence **and click **Machine Learning**.
+3. Click **Manage Algorithm**.
+The table displays the list of algorithms with corresponding columns.
+4. Select one or more non-prebuilt algorithms to delete from the list and click **Delete**.
+The system displays a prompt to confirm the delete action.
+5. Click **Delete**.
+
+
+
