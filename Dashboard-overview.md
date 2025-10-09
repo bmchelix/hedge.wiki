@@ -54,4 +54,34 @@ Name is the event name ( eg HighTemperature) while msg is the actual event messa
 Example query:
 event_type:Anomaly AND status:Open
 
+## Metering dashboard
+Metering tracks the usage of license entitlements from various sources, such as metrics ingested into the edge nodes, machine learning modules, and contextual data ingestion APIs.
+
+The following measurements are available in metering: 
+* Messages
+* Machine learning training time
+* Contextual data
+By tracking these measurements, hEdge IoT Platform generates metering dashboards, which are used to track the actual usage of license entitlements.
+
+To view the metering dashboard, on the hEdge IoT Platform page, select Dashboards > Metering.
+The hEdge License Metering dashboard displays license entitlement usage statistics, including Messages, Machine Learning Training, and Contextual Data.
+
+The following figure shows the metering dashboards with all license entitlements including the filtering toolbar and the component panels such as Messages, Machine Learning Training, and Contextual Data. 
+<img width="824" height="398" alt="image" src="https://github.com/user-attachments/assets/1bf9d5e0-b619-4c6e-826f-8816ee75265a" />
+
+### Filtering toolbar
+With the filtering toolbar, you can customize your views of the hEdge IoT Platform metering data to gain insights into specific aspects of the license entitlements usage statistics, such as Messages, Machine Learning Training, and Contextual Data for selected nodes.
+<img width="752" height="50" alt="image" src="https://github.com/user-attachments/assets/8c9970bb-67b1-4b6e-9eb1-7f1b4a42dbcd" />
+
+List of filters with description:
+* Filter by node: The Filter by Node list is present on the top-left of the toolbar. You can choose one or more nodes to verify the license entitlement usage statistics, including Messages, Machine Learning Training, and Contextual Data. The nodes are differentiated with color codes at the bottom of the Messages graph. 
+<img width="156" height="30" alt="image" src="https://github.com/user-attachments/assets/a6ee7cb3-7ffd-4d05-92d3-88c465534358" />
+
+The following filter options are available:
+   * All: This option displays data aggregated from the selected hEdge IoT Platform environment nodes for the selected message type, machine learning training, and data. 
+   * Selected: This option displays specific nodes you select from the list allowing you to view the statistics for the selected message type, machine learning training, and data.
+* dfdf
+
+
+
 
