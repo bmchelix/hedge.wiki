@@ -61,7 +61,7 @@ The following list describes the signature of the command payload:
 * created: The time stamp of command creation.
 * remediation_id: The ID for remediation.
 * status: The execution status of the command.
------------
+
 json
 {
   "id": "msg.payload.id",
@@ -82,7 +82,7 @@ json
     "ticketType": "Work-Order"
   }
 }
-----------------
+
 Make sure that the DeviceCommand payload is similar (type: DeviceCommand) and that command_parameters are specific to commands as defined by device_service.
 
 Refer to the list of device commands in the device UI and its parameters for further details.
