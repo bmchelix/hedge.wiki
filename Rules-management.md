@@ -134,7 +134,59 @@ You can activate the rule when you want to:
 hEdge IoT Platform displays the confirmation panel.
 6. Click Yes.
 
+## Copying a rule
+With this feature, you copy the refined rule for one node and apply the same rules to another node. By copying rules for another node, you improve the manageability and scalability of your rule configurations in hEdge IoT Platform, contributing to an efficient and streamlined operational workflow.
+You also: 
+* Apply consistent rule configurations across multiple nodes, reducing the need to re-create similar rules for different devices.
+* Copy rules to streamline the process, especially when rules share common conditions or actions.
+* Duplicate and customize rules based on specific node requirements.
+* Apply an update or change to a rule universally by modifying the original rule, and the changes are automatically reflected in all copied instances.
 
+### Before you begin
+* Identify the rule that you intend to copy. Make sure that the rule is already created and configured for a specific node.
+* Clearly understand the target node or device to apply the copied rule. 
+* Verify that the rule you plan to copy is compatible with the target node and that the conditions and actions defined in the rule align with the new node's requirements.
+* Understand the configuration details and specifications of the target node. 
+* Confirm that you have the necessary permissions to copy rules and apply them to different nodes.
+* Understand the purpose of copying the rule to another node. 
 
+### To copy a rule to another mode:
+1. On the hEdge IoT Platform page, select Rules and workflows > Rule Editor.
+2. In the left pane of the Rule Designer page, select a node to design a rule.
+3. In the Configure Nodes pane, click the Rules tab. 
+hEdge IoT Platform displays the list of rules panel:
+<img width="1810" height="864" alt="image" src="https://github.com/user-attachments/assets/cd4a9c08-a065-49c3-8164-4fe4025b352b" />
+4. In the Rules tab, perform the following steps:
+   1. From the list, click the rule to copy.
+   2. Click Copy to initiate the copy process.
+hEdge IoT Platform displays the Copy rule panel with a specific target node or device to apply the copied rule.
+<img width="640" height="610" alt="image" src="https://github.com/user-attachments/assets/e8522278-5873-4b83-a861-f61bdb59b5c7" />
+   3. In the Target pane, select the appropriate node from the available options.
+   4. Click Copy.
+
+## Viewing a data stream
+hEdge IoT Platform ships a predefined data stream called enrichedStream. This stream acquires contextual data from connected devices, sensors, and external systems and helps configure the rules. 
+
+The data source signifies where the data originates, and the stream type specifies its classification, such as EdgeX. The configuration keys are used for enrichment data, providing additional information to enhance the data. Stream formats in JSON define the structure in which the data is presented. They represent real-time or historical data. You can use this data in Rule Designer to create rules based on specific conditions or events.
+
+### Before you begin
+Make sure that devices, sensors, or systems generating data streams are connected and integrated with hEdge IoT Platform.
+Confirm that active data streams are available in the hEdge IoT Platform environment. Data streams are sourced from devices or external systems.
+Verify that the configuration for data sources is correctly set up. Configuration details might include authentication, endpoint settings, and other parameters depending on the data source.
+
+### To view a data stream
+1. On the hEdge IoT Platform page, select Rules and workflows > Rule Editor.
+2. On the left pane of the Rule Designer page, select a node to view a stream.
+3. In the Configure Nodes pane, click the Streams tab.
+4. In the Streams tab, click a stream.
+hEdge IoT Platform displays the following panel:
+<img width="644" height="885" alt="image" src="https://github.com/user-attachments/assets/57af95c4-87b0-4e79-a3f9-529d4f47b6cd" />
+5. In the View Stream panel, observe the following fields:
+Name: Indicates the identifier for the data stream.
+Datasource: Specifies the origin or provider of the data. In this case, the data source is enrichedStream.
+Stream type: Specifies the type of stream, such as EdgeX.
+Configuration key: Refers to the configuration key associated with enrichment data.
+Stream format: Indicates the format of the stream in JSON.
+ 
 
 
