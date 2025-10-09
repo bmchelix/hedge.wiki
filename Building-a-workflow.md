@@ -41,6 +41,34 @@ We recommend printing the subscribed event to obtain the event field names.
    * Output: Auto-detection is usually sufficient. Select the parsed JSON object because the Event is in JSON format.
    * Name: Displays the event name from the Events field.
 
+## Building and executing remediation commands
+Automating remedial actions is a key objective in workflow creation. hEdge IoT Platform supports two types of remedial actions: DeviceCommand and NewServiceRequest. Regardless of the type chosen, you must construct the command payload and publish the payload to the {nodeid}/commands topic. 
+You must replace nodeid with the actual nodeid where the workflow operates, obtainable from the device UI listing.
+The following list describes the signature of the command payload:
+<html>
+<body>
+<!--StartFragment-->
+d | A unique identifier.
+-- | --
+device_name | The name of the device.
+type | The type of command. For example, NewServiceRequest, CloseServiceRequest, DeviceCommand.
+execution_node_type | The type of execution node. For example, Edge, Core.
+name | The name of the command.
+command_parameters | Parameters required for the command.
+problem | The description of the problem.
+source_node | The original node triggering the event.
+severity | The severity level of the event.
+command_uri | The URI for the command.
+event_id | The ID of the event.
+correlation_id | The correlation ID for tracking.
+created | The time stamp of command creation.
+remediation_id | The ID for remediation.
+status | The execution status of the command.
+
+<!--EndFragment-->
+</body>
+</html>
+
 
 
 
