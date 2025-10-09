@@ -45,29 +45,71 @@ We recommend printing the subscribed event to obtain the event field names.
 Automating remedial actions is a key objective in workflow creation. hEdge IoT Platform supports two types of remedial actions: DeviceCommand and NewServiceRequest. Regardless of the type chosen, you must construct the command payload and publish the payload to the {nodeid}/commands topic. 
 You must replace nodeid with the actual nodeid where the workflow operates, obtainable from the device UI listing.
 The following list describes the signature of the command payload:
-<html>
-<body>
-<!--StartFragment-->
-d | A unique identifier.
--- | --
-device_name | The name of the device.
-type | The type of command. For example, NewServiceRequest, CloseServiceRequest, DeviceCommand.
-execution_node_type | The type of execution node. For example, Edge, Core.
-name | The name of the command.
-command_parameters | Parameters required for the command.
-problem | The description of the problem.
-source_node | The original node triggering the event.
-severity | The severity level of the event.
-command_uri | The URI for the command.
-event_id | The ID of the event.
-correlation_id | The correlation ID for tracking.
-created | The time stamp of command creation.
-remediation_id | The ID for remediation.
-status | The execution status of the command.
+**Important**: The command_parameters value is specific to the service and is obtained from user input in Digital Workplace. ServiceID represents the ID for the specific service definition.
+* id: A unique identifier
+* device_name: The name of the device.
+* type: The type of command. For example, NewServiceRequest, CloseServiceRequest, DeviceCommand.
+* execution_node_type: The type of execution node. For example, Edge, Core.
+* name: The name of the command.
+* command_parameters: Parameters required for the command.
+* problem: The description of the problem.
+* source_node: The original node triggering the event.
+* severity: The severity level of the event.
+* command_uri: The URI for the command.
+* event_id: The ID of the event.
+* correlation_id: The correlation ID for tracking.
+* created: The time stamp of command creation.
+* remediation_id: The ID for remediation.
+* status: The execution status of the command.
+-----------
+json
+{
+  "id": "msg.payload.id",
+  "correlation_id": "msg.payload.correlation_id",
+  "device_name": "msg.payload.device_name",
+  "name": "msg.payload.name",
+  "type": "NewServiceRequest",
+  "problem": "Gearbox failure due to low oil",
+  "source_node": "msg.payload.source_node",
+  "severity": "msg.payload.severity",
+  "event_id": "msg.payload.id",
+  "status": "msg.payload.status",
+  "command_parameters": {
+    "serviceID": "11903",
+    "Fuel Level": "msg.payload.actual_value.toString()",
+    "Reason for Request": "Gearbox failure again due to low oil",
+    "summary": "Order Onsite Fuel Service LowOilOpen",
+    "ticketType": "Work-Order"
+  }
+}
+----------------
+Make sure that the DeviceCommand payload is similar (type: DeviceCommand) and that command_parameters are specific to commands as defined by device_service.
 
-<!--EndFragment-->
-</body>
-</html>
+Refer to the list of device commands in the device UI and its parameters for further details.
+
+## Using Workflow Designer
+The following tasks provide high-level steps to build a workflow and generate service requests by using Node-Red. We recommend referring to [Documentation: Node-RED](https://nodered.org/docs/).
+
+### To build a workflow
+1. On the hEdge IoT Platform page, select Rules and workflows > Workflow Builder.
+hEdge IoT Platform displays the following panel:
+2. In the left pane of the Workflow builder page, select a node to build a workflow.
+3. In the Streams pane, select a data stream for a node.
+4. In the Workflow space, perform the following steps:
+   1. Add an input node by performing the following steps:
+   2. Add processing nodes by performing the following steps:
+   3. Add output nodes by performing the following steps:
+   4. Define the data flow and logic by performing the following steps:
+   5. Add an input node by performing the following steps:
+   6. Add an input node by performing the following steps: 
+5. (_Optional_) To monitor and test the workflow, use the Node-RED debug panel to monitor the output and behavior of your workflow.
+6. Click Save.
+After the deployment, ongoing monitoring and maintenance are essential to make sure the workflow operates effectively. This monitoring might involve periodic updates, adjustments to accommodate changing conditions, and performance optimization.
+
+
+
+
+
 
 
 
