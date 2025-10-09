@@ -106,6 +106,30 @@ hEdge IoT Platform displays the following panel:
 6. Click Save.
 After the deployment, ongoing monitoring and maintenance are essential to make sure the workflow operates effectively. This monitoring might involve periodic updates, adjustments to accommodate changing conditions, and performance optimization.
 
+### Generating service requests by using Node-RED
+1. On the hEdge IoT Platform page, select Rules and workflows > Workflow Builder.
+2. Under Note in the Workflow builder page, select a node to build a workflow.
+3. In the Streams pane, select a data stream for a node.
+4. In the workflow space, perform the following steps:
+   1. Add an input node by performing the following steps:
+      1. Drag and drop an input node from the left sidebar onto the workspace.
+      2. Configure this input node to receive the event data related to the oil level.
+For example, you might use an MQTT input node to subscribe to a specific MQTT topic where hEdge IoT Platform publishes the oil-level data.
+   2. Add a rule node by performing the following steps:
+      1. Drag and drop a function or switch node to your workspace.
+      2. Configure this node to check whether the received oil level data is below the threshold.
+You must write a JavaScript function that evaluates the data and decides whether it triggers the rule.
+   3. Add an output node by performing the following steps:
+      1. Drag and drop an output node onto the workspace.
+      2. Configure this output node to create a work order when the rule is met.
+Depending on your setup, this action might involve making an HTTP POST request to a service that handles work orders or using a custom node if available.
+   4. Connect nodes by performing the following steps:
+      1. Connect the nodes in your workflow by drawing lines between them.
+      2. Connect the output of the rule node to the output node's input to establish the data flow.
+5. Configure the output node to create a work order with the necessary details when the rule is satisfied.
+This step depends on the specific system or service you are integrating.
+6. To deploy the workflow, click Deploy to save and activate your workflow.
+When the oil level drops below the defined threshold, the workflow triggers the creation of a work order to replenish the oil automatically. Make sure to customize the nodes, rules, and actions to match your actual setup and requirements.
 
 
 
