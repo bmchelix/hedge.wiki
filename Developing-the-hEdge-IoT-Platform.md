@@ -34,4 +34,20 @@ The following example displays the URL components:
   * Value: Application server error
   * Description: An error has occurred on the server.
 
+## Supported HTTP methods
+The API supports standard HTTP methods such as POST to create new resources. These HTTP methods provide a standardized way for clients to interact with a REST API and perform various operations on resources.
+The following list provides the standard HTTP methods for a REST API:
+* POST: It is used for submitting data to be processed, typically creating a new resource on the server.
+* PUT: It is used for updating or creating a new resource if it does not exist. It replaces the entire resource if it already exists.
+* PATCH: It is similar to PUT but is used for applying partial modifications to a resource. It updates the fields provided in the request.
+* GET: It is used to retrieve data from the server and request information about a resource or a collection of resources.
+* DELETE: It is used for requesting the removal of a resource on the server. It performs the deletion of the specified resource.
+
+## Access and authentication for the REST API
+To get started with the hEdge IoT Platform REST API, you must:
+1. Obtain API Credentials: Contact your Helix Edge administrator to obtain the necessary API credentials, including API keys or tokens.
+2. Read the API Documentation: Familiarize yourself with the API documentation, which provides detailed information about available endpoints, request formats, and response structures.
+3. Make API Requests: Start making API requests by using tools like curl, Postman, or by integrating the API into your applications.
+
+
 
