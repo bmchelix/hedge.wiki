@@ -108,11 +108,14 @@ Currently, we support basic authorization. The SSO will be integrated in the fut
 **GET/contextual_data**
 
 **Request URL**
+
 http
 GET {{hedgeURL}}/hedge/api/v2/metadata/device/biz/{{deviceName}}
 
 **API request example**
-Example request URL
+
+**Example request URL**
+
 bash
 curl --location --request GET '{{hedgeURL}}/hedge/api/v2/metadata/device/biz/{{deviceName}}' \
 --header 'Authorization: Basic YWRtaW46YWRtaW4='
@@ -126,6 +129,67 @@ In this example:
 After successful integration, the device sends the contextual data to hEdge IoT Platform, which is integrated with the field names in the device profile. 
 
 
+## API - Ingest data from various devices
+This API provides a straightforward method for sending device-related metrics, such as fuel pump data, to your server.
+
+Make sure to provide the required parameters in the request body and set the appropriate headers. The curl example demonstrates a typical API call for sending device metrics. Before you run an endpoint, you must authenticate yourself. 
+
+**POST/metrics**
+
+**Request URL**
+
+http://<localhost>:<Port Number>/api/v2/device/metrics
+
+**API request example**
+
+**Example request URL**
+
+bash
+curl -X POST http://localhost:54444/api/v2/device/metrics -d '{"key": "value"}' -H 'Content-Type: application/json'
+
+In this example, replace {"key": "value"} it with your JSON payload or data you want to send in the request body. The -H 'Content-Type: application/json header specifies that the content being sent is in the JSON format. You must adjust the payload according to your API requirements. This way, you can make the POST call more generic and adaptable to different scenarios.
+
+**Request header**
+
+Content-Type: application/json
+
+**Parameters**
+
+* profileName: Not mandatory
+  * Located in: query
+  * Description: The profile name is associated with the device.
+  * Schema: string
+* deviceId: Not mandatory
+  * Located in: query
+  * Description: This parameter is auto-generated and a unique identifier of the device.
+  * Schema: string
+* deviceName: Not mandatory 
+  * Located in: query
+  * Description: The name or identifier of the device. Use this parameter for all APIs.
+This parameter is unique across all nodes.
+  * Schema: string
+* isEvent: Not mandatory 
+  * Located in: query
+  * Description: Indicates whether the data represents an event (true) or not (false).
+  * Schema: boolean
+* metrics: Not mandatory
+  * Located in: query
+  * Description: An array of metric objects, each containing the following fields:
+    * name (string): The name of the metric.
+    * value (number): The value of the metric.
+    * origin (number): The microsecond time stamp when the metric data was recorded.
+  * Schema: array
+
+**Example request body**
+<img width="1466" height="556" alt="image" src="https://github.com/user-attachments/assets/97241634-cb59-4304-b564-f609e4da331b" />
+
+**Example request with cURL**
+<img width="1475" height="580" alt="image" src="https://github.com/user-attachments/assets/6507b466-2a9d-40aa-865d-23a19aa7b51d" />
+
+**Response**
+
+The API responds with an appropriate HTTP status code to indicate the success or failure of the request. A successful response has a status code of 200 OK.
+<img width="1480" height="97" alt="image" src="https://github.com/user-attachments/assets/0acb027d-aba0-4545-adf5-4eeee97db9e1" />
 
 
 
