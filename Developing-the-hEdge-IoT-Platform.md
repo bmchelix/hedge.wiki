@@ -15,21 +15,23 @@ The following example displays the URL components:
 * Endpoint path: This path is specific to the particular endpoint you want to run. Depending on the endpoint type, it might include query parameters that can help identify the resource selection criteria.
 
 ## Supported HTTP status codes
-* Code:
-Value:
-Description: 
-* Code:
-Value:
-Description: 
-* Code:
-Value:
-Description: 
-* Code:
-Value:
-Description: 
-* Code:
-Value:
-Description: 
-* Code:
-Value:
-Description: 
+* Code: 200
+  * Value: OK
+  * Description: The operation is successful.
+* Code: 400
+  * Value: Bad request
+  * Description: The request is invalid.
+* Code: 404
+  * Value: Not found
+  * Description: This status code is used when a resource does not exist.
+* Code: 401
+  * Value: Unauthorized access
+  * Description: The authentication failed for the user.
+* Code: 403
+  * Value: Forbidden
+  * Description: The user is not allowed to operate.
+* Code: 500
+  * Value: Application server error
+  * Description: An error has occurred on the server.
+
+
