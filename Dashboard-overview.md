@@ -76,11 +76,40 @@ With the filtering toolbar, you can customize your views of the hEdge IoT Platfo
 List of filters with description:
 * Filter by node: The Filter by Node list is present on the top-left of the toolbar. You can choose one or more nodes to verify the license entitlement usage statistics, including Messages, Machine Learning Training, and Contextual Data. The nodes are differentiated with color codes at the bottom of the Messages graph. 
 <img width="156" height="30" alt="image" src="https://github.com/user-attachments/assets/a6ee7cb3-7ffd-4d05-92d3-88c465534358" />
-
-The following filter options are available:
+The following options are available:
    * All: This option displays data aggregated from the selected hEdge IoT Platform environment nodes for the selected message type, machine learning training, and data. 
    * Selected: This option displays specific nodes you select from the list allowing you to view the statistics for the selected message type, machine learning training, and data.
-* dfdf
+* IOT Messages Type: The IOT Messages Type list filters the message type for the selected ML training jobs.  
+<img width="264" height="30" alt="image" src="https://github.com/user-attachments/assets/4582b1bc-d0d1-4ae5-a16c-8f8bbf056a38" />
+The following options are available:
+   * Metric Count: This option provides a simple count of metric messages for selected nodes.
+   * Metric IoT Message Count: This option offers a more granular view, counting individual messages related to IoT metrics for selected nodes.
+   * Command Count: This option gives a general count of command-related messages for selected nodes.
+   * Command IoT Message Count: This option looks more detailed, counting individual messages linked to IoT commands for selected nodes.
+* ML Training Minutes: The ML Training Minutes list displays the machine learning training tasks conducted with their status. The system factors the Completed and the Cancelled tasks as license usage. 
+<img width="247" height="30" alt="image" src="https://github.com/user-attachments/assets/467dbe36-98ac-48f1-bbc2-cd978813c47d" />
+The following options are available:
+   * Completed: This option displays the total time spent on ML training jobs that finished successfully for selected nodes.
+   * Canceled: This option displays the time spent on ML training jobs that were intentionally stopped before completion.
+   * Terminated: This option displays the time spent on ML training jobs that were prematurely ended by the system or an external factor, for example, due to an error or resource issue.
+   * Failed: This option displays the time spent on ML training jobs that encountered errors and did not complete successfully.
+
+### Panels is the Metering dashboard
+The following list describes the panels in the Metering dashboard:
+* Messages: A message is a metric or command sent between IoT devices and a service. The message can be sent from an IoT device to the service (for example, a sensor sending a temperature reading) or from a service to the IoT device (for example, the service sending a configuration setting to an IoT device). Each message has a limited size of 100 bytes. If an instruction or piece of information is too long to fit in one message, it gets split into multiple messages.
+<img width="1846" height="261" alt="image" src="https://github.com/user-attachments/assets/c0957e01-6fab-442e-a1bd-e2ad3f5d0d05" />
+In this illustration, the Total Message label on the left side of the Dashboard pane displays the messages received by the system from IoT devices over a period. On the right side of the Dashboard pane, the y-axis represents the total messages received, and the x-axis represents the total message timeframe. The legend items at the bottom of the chart are visual representations of selected nodes. The graph displays the metrics count for selected nodes, each with a unique color code.
+* ML training time: The ML Training Time dashboard tracks customers' time to train their models on BMC's standard training instance. It tracks resource usage and bills based on the training time. The dashboard also provides additional information about completed versus canceled, terminated, or failed training, allowing you to make inferences.
+<img width="1844" height="269" alt="image" src="https://github.com/user-attachments/assets/0947ea0e-dd20-4200-b810-9b68eef79505" />
+In this illustration, the Total Training (Completed + Canceled) label displays the time spent on training machine learning models for a period, including the canceled sessions. The y-axis represents the training time, and the x-axis represents the timeframe. The legend items at the bottom of the chart are visual representations of selected nodes. The graph displays the total time spent to complete the ML training for the selected node with a unique color code.
+* Contextual data ingested: Contextual Data refers to information that provides additional context or meaning to other data points. It includes location data, user demographics, sensor readings, or other relevant details that enhance understanding. You can track the contextual data generated and transmitted to understand usage patterns and optimize data collection processes.
+<img width="1831" height="269" alt="image" src="https://github.com/user-attachments/assets/6e3bd2f3-8dce-483c-bb86-260736a5e27d" />
+In this illustration, The Total Data label is on the left side of the Dashboard pane. The graph displays the contextual data transmitted to the Subscription Services for the selected period. On the right side of the Dashboard pane, the y-axis represents the Contextual Data Ingested, and the x-axis represents the timeframe. The legend items at the bottom of the chart are visual representations of selected nodes. The graph displays the total contextual data ingested for selected nodes with unique color codes.
+
+Each legend item has a unique color to highlight a node from a specific data series.
+
+
+
 
 
 
