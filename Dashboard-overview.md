@@ -115,6 +115,47 @@ In this illustration, The Total Data label is on the left side of the Dashboard 
 
 Each legend item has a unique color to highlight a node from a specific data series.
 
+## To view the metering data by time interval
+**Important**: The Time Interval setting only impacts the graphs displayed on the right-hand side. Totals for the last year (shown on the left) remain unchanged regardless of the selected time interval.
+
+1. Go to Dashboard > Metering.
+2. In the menu bar, click the Time Interval icon.
+3. From the Time Interval panel, do one of the following:
+   * Select a pre-defined time interval from the time picker list; for example, select Last 15 minutes to automatically populate the From and To text boxes.
+   * Select a start and end time for the timeframe by using the following steps:
+      1. In the From text box, enter the starting date and time for the desired timeframe.
+      2. In the To text box, enter the ending date and time for the desired timeframe.
+      3. Click Apply Time Range.
+The system automatically refreshes the graphs on the dashboard to display data for the selected timeframe. The graph offers an interactive zoom feature. You can hold your mouse cursor over an area to expand it for a closer look.
+
+## Setting the auto-refresh rate
+Setting an auto-refresh rate refers to configuring a system or application to automatically refresh its metering data at regular intervals without requiring manual intervention.
+Perform the following steps to set an auto-refresh rate:
+1. Go to Dashboard > Metering.
+2. From the menu, click the Auto Refresh Interval icon.
+3. From the Auto Refresh Interval icon, select the time interval to refresh.
+
+## Using interactive features in the chart panel
+The following are the interactive features supported for the legend items at the bottom of the chart:
+* Using a specific node
+* Changing a legend color
+
+### To use a specific node:
+1. Go to the Chart
+2. Click a specific label of a legend item.
+The chart displays the corresponding node in the Chart panel.
+
+### To change the legend color
+1. Go to the Chart panel
+2. Click a specific legend color.
+The chart displays the color palette.
+3. Select an appropriate color for the node.
+The corresponding node changes the color of the Chart panel.
+
+
+
+
+
 
 
 
