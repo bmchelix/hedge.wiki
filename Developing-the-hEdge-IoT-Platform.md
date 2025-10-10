@@ -106,9 +106,11 @@ Currently, we support basic authorization. The SSO will be integrated in the fut
 ### API - Retrieve contextual data
 
 **GET/contextual_data**
+
 **Request URL**
 http
 GET {{hedgeURL}}/hedge/api/v2/metadata/device/biz/{{deviceName}}
+
 **API request example**
 Example request URL
 bash
