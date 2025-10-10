@@ -191,7 +191,20 @@ This parameter is unique across all nodes.
 The API responds with an appropriate HTTP status code to indicate the success or failure of the request. A successful response has a status code of 200 OK.
 <img width="1480" height="97" alt="image" src="https://github.com/user-attachments/assets/0acb027d-aba0-4545-adf5-4eeee97db9e1" />
 
+## Accessing API by using Swagger UI
 
+You can use an Application Programming Interface (API) by executing API requests using Swagger. Swagger UI allows visualizing and interacting with the API’s resources without any implementation logic in place. It is automatically generated from your OpenAPI specification, and the visual documentation makes it easy for back-end implementation and client-side consumption.
+
+### Important considerations
+* Be careful when using POST, PUT, PATCH, or DELETE requests. These operations modify data on the server. Double-check your parameters and request body before executing these types of calls, especially in a production environment. Recommend testing on a development or staging environment first.
+* If you make too many requests in a short period, you might receive a 429 Too Many Requests error. 
+* Learn to interpret the HTTP status codes and error messages that the API returns. This helps you to trouble shoot problems.
+* Swagger UI includes schemas at the bottom of the page. These define the structure of the data used in request and response bodies. Refer to these schemas to understand the expected data format.
+
+### Before you begin
+* URL of the hEdge IoT Platform core node.  
+* Connected to the same network with appropriate firewall rules configured, or use a VPN if necessary.
+* Depending on the platform, you might authenticate before executing swagger requests. Consult your administrator to determine the required authentication method.
 
 
 
