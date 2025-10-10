@@ -206,6 +206,41 @@ You can use an Application Programming Interface (API) by executing API requests
 * Connected to the same network with appropriate firewall rules configured, or use a VPN if necessary.
 * Depending on the platform, you might authenticate before executing swagger requests. Consult your administrator to determine the required authentication method.
 
+### To access hEdge APIs through Swagger UI
+1. Launch your preferred web browser.
+2. In the web browser address bar, enter the URL of your core node followed by /swagger/index.html. For instance, in http://xxx-aus-wxrld7:8000/swagger/index.html. xxx-aus-wxrld7:8000 is the URL of the core node. 
+Replace with your core node URL.
+3. Press Enter.
+You see a page titled Hedge Edge API as follows:
+<img width="1128" height="642" alt="image" src="https://github.com/user-attachments/assets/153fccc3-52ba-4512-a0d5-3163aeabf9f1" />
+
+The page lists the available API endpoint categories for API calls. These APIs are grouped by functionality, such as Devices, Alerts, or Users.
+<img width="1908" height="891" alt="image" src="https://github.com/user-attachments/assets/d2484f70-f394-4796-bb81-b65c2baf7182" />
+
+4. Click the name of an API request to expand it. For example, click GET /api.v3/deviceinfo/device/name/{deviceName} Get Complete Device Info to expand it. The system reveals details about that specific API call. Each request has a description explaining its purpose.
+5. In the Parameters section, observe for the following: 
+   * Path Parameters: Parts of the URL that specify a particular resource, for example /devices/{deviceId} where {deviceId} is a path parameter.
+   * Query Parameters: Optional parameters are added to the URL after a ?, for example /devices?status=active.
+   * Request Body: For POST, PUT, and sometimes PATCH requests, this field describes the data you must send in the body of the request in JSON format. Swagger UI often shows you the expected data structure, such as the schema.
+   * Headers: Custom request headers.
+6. (Optional) In case the Authorize button is present, perform the following steps. 
+   1. 
+   2. 
+   3. 
+   4. 
+   5. 
+7. Select an API request to test, for example, a GET request to retrieve data, and perform the following steps:
+   1. 
+   2. 
+   3. 
+      *  
+      * 
+      * 
+      * 
+      * 
+8. Click the lock icon to log out.
+
+
 
 
 
