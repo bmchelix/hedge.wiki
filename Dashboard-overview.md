@@ -78,25 +78,25 @@ List of filters with description:
 <img width="156" height="30" alt="image" src="https://github.com/user-attachments/assets/a6ee7cb3-7ffd-4d05-92d3-88c465534358" />
 
 The following options are available:
-   * All: This option displays data aggregated from the selected hEdge IoT Platform environment nodes for the selected message type, machine learning training, and data. 
-   * Selected: This option displays specific nodes you select from the list allowing you to view the statistics for the selected message type, machine learning training, and data.
+      * All: This option displays data aggregated from the selected hEdge IoT Platform environment nodes for the selected message type, machine learning training, and data. 
+      * Selected: This option displays specific nodes you select from the list allowing you to view the statistics for the selected message type, machine learning training, and data.
 
 * IOT Messages Type: The IOT Messages Type list filters the message type for the selected ML training jobs.  
 <img width="264" height="30" alt="image" src="https://github.com/user-attachments/assets/4582b1bc-d0d1-4ae5-a16c-8f8bbf056a38" />
 
 The following options are available:
-   * Metric Count: This option provides a simple count of metric messages for selected nodes.
-   * Metric IoT Message Count: This option offers a more granular view, counting individual messages related to IoT metrics for selected nodes.
-   * Command Count: This option gives a general count of command-related messages for selected nodes.
-   * Command IoT Message Count: This option looks more detailed, counting individual messages linked to IoT commands for selected nodes.
+      * Metric Count: This option provides a simple count of metric messages for selected nodes.
+      * Metric IoT Message Count: This option offers a more granular view, counting individual messages related to IoT metrics for selected nodes.
+      * Command Count: This option gives a general count of command-related messages for selected nodes.
+      * Command IoT Message Count: This option looks more detailed, counting individual messages linked to IoT commands for selected nodes.
 
 * ML Training Minutes: The ML Training Minutes list displays the machine learning training tasks conducted with their status. The system factors the Completed and the Cancelled tasks as license usage. 
 <img width="247" height="30" alt="image" src="https://github.com/user-attachments/assets/467dbe36-98ac-48f1-bbc2-cd978813c47d" />
 
 The following options are available:
-   * Completed: This option displays the total time spent on ML training jobs that finished successfully for selected nodes.
-   * Canceled: This option displays the time spent on ML training jobs that were intentionally stopped before completion.
-   * Terminated: This option displays the time spent on ML training jobs that were prematurely ended by the system or an external factor, for example, due to an error or resource issue.
+      * Completed: This option displays the total time spent on ML training jobs that finished successfully for selected nodes.
+      * Canceled: This option displays the time spent on ML training jobs that were intentionally stopped before completion.
+      * Terminated: This option displays the time spent on ML training jobs that were prematurely ended by the system or an external factor, for example, due to an error or resource issue.
    * Failed: This option displays the time spent on ML training jobs that encountered errors and did not complete successfully.
 
 ### Panels is the Metering dashboard
