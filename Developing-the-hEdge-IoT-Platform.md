@@ -224,20 +224,20 @@ The page lists the available API endpoint categories for API calls. These APIs a
    * Request Body: For POST, PUT, and sometimes PATCH requests, this field describes the data you must send in the body of the request in JSON format. Swagger UI often shows you the expected data structure, such as the schema.
    * Headers: Custom request headers.
 6. (Optional) In case the Authorize button is present, perform the following steps. 
-   1. 
-   2. 
-   3. 
-   4. 
-   5. 
+   1. On the top left corner of the Swagger UI, click Authorize.
+   2. Select the appropriate authentication method that the hEdge IoT Platform instance uses.
+   3. Enter the required credentials.
+   4. Click Authorize. The system authorizes you to make API calls. If there are multiple security schemes, you must approve each one.
+   5. Click Close.
 7. Select an API request to test, for example, a GET request to retrieve data, and perform the following steps:
-   1. 
-   2. 
-   3. 
-      *  
-      * 
-      * 
-      * 
-      * 
+   1. In the expanded endpoint section, click Try it out.
+   2. If the endpoint requires parameters such as path, query, or body, enter the appropriate values in the provided fields. Swagger UI provides helpful input validation and suggestions based on the API definition.
+   3. Click Execute. The system returns with the request. The following table describes the parameters:
+      * Curl Command: Swagger UI shows you the equivalent curl command that was executed. This is useful for scripting or debugging.
+      * Request URL: The full URL used for the request.
+      * Response Code: The server returns the HTTP status code. For example, 200, 404, and so on.
+      * Response Body: The server returns the data in JSON format. The body is the data you requested.
+      * Response Headers: The server returns the HTTP headers.
 8. Click the lock icon to log out.
 
 
